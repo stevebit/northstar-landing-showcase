@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Northstar Medical — Care, in person.</title>
+    <meta name="description" content="Real Ontario clinicians, modern primary care, and the kind of relationship that stays with you. Northstar is online primary care built for the people who need it most.">
+
+    <link rel="manifest" href="#">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="Northstar Medical">
+    <meta name="theme-color" content="#5b6f53">
+    <link rel="apple-touch-icon" href="#">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,300..700;1,6..72,300..700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../css/landing-faces.css?v=1">
+    <link rel="stylesheet" href="../css/mobile-ios.css">
+
+</head>
+<body>
+    
+<style nonce="static">
+    .showcase-bar {
+        background: #0a0a0a;
+        color: #fff;
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+        font-size: 13px;
+        line-height: 1.3;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+        position: relative;
+        z-index: 200;
+    }
+    .showcase-bar-inner {
+        max-width: 1320px;
+        margin: 0 auto;
+        padding: 12px 24px;
+        display: flex;
+        align-items: center;
+        gap: 18px;
+        flex-wrap: wrap;
+    }
+    .showcase-bar a.back {
+        color: rgba(255, 255, 255, 0.85);
+        text-decoration: none;
+        font-weight: 500;
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        padding: 6px 10px;
+        border-radius: 6px;
+        transition: background 160ms ease, color 160ms ease;
+    }
+    .showcase-bar a.back:hover { background: rgba(255, 255, 255, 0.1); color: #fff; }
+    .showcase-bar .meta {
+        display: inline-flex; align-items: baseline; gap: 10px;
+        color: rgba(255, 255, 255, 0.65);
+        flex: 1 1 auto;
+        min-width: 0;
+    }
+    .showcase-bar .meta .nm {
+        color: #fff; font-weight: 600; font-size: 14px;
+    }
+    .showcase-bar .meta .tg {
+        color: rgba(255, 255, 255, 0.6); font-style: italic;
+        white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+    }
+    .showcase-bar .swatch {
+        display: inline-block; width: 12px; height: 12px;
+        border-radius: 50%;
+        margin-right: 4px;
+        vertical-align: middle;
+        border: 1px solid rgba(255, 255, 255, 0.25);
+    }
+    .showcase-bar .vote {
+        display: inline-flex; align-items: center; gap: 8px;
+    }
+    .showcase-bar .vote .count {
+        font-variant-numeric: tabular-nums;
+        font-weight: 600;
+        background: rgba(255, 255, 255, 0.1);
+        color: #fff;
+        padding: 4px 10px; border-radius: 999px;
+        font-size: 12px;
+    }
+    .showcase-bar button.vote-btn {
+        appearance: none; border: 0;
+        background: #fff; color: #0a0a0a;
+        font: inherit; font-weight: 600;
+        padding: 7px 14px; border-radius: 999px;
+        cursor: pointer;
+        transition: background 160ms ease, color 160ms ease, opacity 160ms ease;
+    }
+    .showcase-bar button.vote-btn:hover { background: #d4dccd; }
+    .showcase-bar button.vote-btn.voted {
+        background: rgba(255, 255, 255, 0.12);
+        color: #fff;
+        cursor: default;
+    }
+    .showcase-bar button.vote-btn:disabled { opacity: 0.6; cursor: progress; }
+    .showcase-bar .toast {
+        margin-left: 6px; font-size: 12px;
+        color: rgba(255, 255, 255, 0.85);
+        opacity: 0; transition: opacity 200ms ease;
+    }
+    .showcase-bar .toast.show { opacity: 1; }
+    @media (max-width: 720px) {
+        .showcase-bar-inner { padding: 10px 14px; gap: 10px; }
+        .showcase-bar .meta .tg { display: none; }
+    }
+</style>
+
+<div class="showcase-bar" role="region" aria-label="Northstar landing showcase">
+    <div class="showcase-bar-inner">
+        <a class="back" href="../" aria-label="Back to all designs">
+            ← All designs
+        </a>
+        <div class="meta">
+            <span class="swatch" style="background: #5b6f53"></span>
+            <span class="nm">Faces</span>
+            <span class="tg">Care, in person.</span>
+        </div>
+        <div class="vote">
+            <span class="count" data-showcase-count>Cast your vote →</span>
+            <a class="vote-btn" href="REPLACE_WITH_YOUR_GOOGLE_FORM_URL" target="_blank" rel="noopener noreferrer" data-vote-slug="faces">Vote on the form ↗</a>
+            
+        </div>
+    </div>
+</div>
+
+
+    <a href="#main" class="skip-link">Skip to main content</a>
+
+    <header class="site-header">
+        <div class="shell site-header-inner">
+            <a href="../" class="brand" aria-label="Northstar Medical home">
+                <svg class="brand-mark" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 2 L13.6 9.4 L21 11 L13.6 12.6 L12 20 L10.4 12.6 L3 11 L10.4 9.4 Z"/>
+                </svg>
+                <span class="brand-text">Northstar<em>.</em></span>
+            </a>
+            <nav class="nav" aria-label="Primary navigation">
+                <a href="#how">How it works</a>
+                <a href="#team">Our practice</a>
+                <a href="#story">A patient's morning</a>
+                <a href="#membership">Pricing</a>
+                <a href="#faq">FAQ</a>
+            </nav>
+            <div class="header-actions">
+                <a href="https://northstarmed.ca/patient/login" class="signin">Sign in</a>
+                <a href="https://northstarmed.ca/patient/register?launch_booking=1&amp;return_to=%2Fenhanced-diagnostic" class="btn ink">Reserve opening week</a>
+            </div>
+            <button class="menu-toggle" type="button" onclick="toggleMobileMenu()" aria-label="Open menu" aria-controls="mobileMenu" aria-expanded="false">≡</button>
+        </div>
+    </header>
+
+    <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+        <div class="mobile-menu-header">
+            <a href="../" class="brand">
+                <svg class="brand-mark" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2 L13.6 9.4 L21 11 L13.6 12.6 L12 20 L10.4 12.6 L3 11 L10.4 9.4 Z"/></svg>
+                <span class="brand-text">Northstar<em>.</em></span>
+            </a>
+            <button class="mobile-menu-close" type="button" onclick="toggleMobileMenu()" aria-label="Close menu">×</button>
+        </div>
+        <div class="mobile-menu-links">
+            <a href="#how" onclick="toggleMobileMenu()">How it works</a>
+            <a href="#team" onclick="toggleMobileMenu()">Our practice</a>
+            <a href="#story" onclick="toggleMobileMenu()">A patient's morning</a>
+            <a href="#membership" onclick="toggleMobileMenu()">Pricing</a>
+            <a href="#faq" onclick="toggleMobileMenu()">FAQ</a>
+        </div>
+        <div class="mobile-menu-actions">
+            <a href="https://northstarmed.ca/patient/login" class="btn outline large">Sign in</a>
+            <a href="https://northstarmed.ca/patient/register?launch_booking=1&amp;return_to=%2Fenhanced-diagnostic" class="btn ink large">Reserve opening week</a>
+        </div>
+    </div>
+
+    <main id="main">
+
+        <section class="hero">
+            <div class="shell">
+                <div class="hero-grid">
+                    <div class="hero-text">
+                        <span class="eyebrow">
+                            <span class="dot"></span>
+                            Now opening · Sault Ste. Marie
+                        </span>
+                        <h1 class="h1">
+                            A real family doctor, <em>online.</em>
+                        </h1>
+                        <p class="dek">
+                            Ontario-licensed clinicians, connected records, and
+                            the kind of relationship that stays with you between
+                            visits — not just during them. Built for the people
+                            who haven't had a family doctor in years.
+                        </p>
+                        <div class="hero-cta">
+                            <a href="https://northstarmed.ca/patient/register?launch_booking=1&amp;return_to=%2Fenhanced-diagnostic" class="btn ink large">
+                                Reserve opening week <span class="arrow">→</span>
+                            </a>
+                            <a href="https://northstarmed.ca/patient/billing/membership" class="btn ghost">
+                                Read about Northstar+
+                            </a>
+                        </div>
+                        <div class="hero-credentials">
+                            <div class="cred">
+                                <div class="l">Licensure</div>
+                                <div class="v">CPSO virtual care</div>
+                            </div>
+                            <div class="cred">
+                                <div class="l">Privacy</div>
+                                <div class="v">PHIPA aligned</div>
+                            </div>
+                            <div class="cred">
+                                <div class="l">Coverage</div>
+                                <div class="v">OHIP friendly</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="hero-image">
+                        <img src="../images/landing/northstar-hero-doctor.png" alt="Dr. Sarah Chen, family physician at Northstar, on a video consultation in her Sault Ste. Marie office" loading="eager">
+                        <span class="caption">Dr. Sarah Chen · Family medicine</span>
+                        <div class="floating-card">
+                            <div class="avatar">SC</div>
+                            <div class="body">
+                                <div class="nm">Dr. Sarah Chen</div>
+                                <div class="role">Family medicine · 12 yrs</div>
+                            </div>
+                            <div class="status"><span class="d"></span>Live</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="trust">
+            <div class="shell">
+                <div class="trust-row">
+                    <span class="item">Ontario-licensed clinicians</span>
+                    <span class="item">CPSO virtual care</span>
+                    <span class="item">PHIPA aligned</span>
+                    <span class="item">OHIP friendly</span>
+                    <span class="item">FHIR R4 records</span>
+                    <span class="item">Connected pharmacies</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="how">
+            <div class="shell">
+                <div class="split">
+                    <div class="split-image">
+                        <img src="../images/landing/northstar-patient-home.png" alt="A patient in her Sault Ste. Marie home, on a video consultation with her Northstar clinician" loading="lazy">
+                        <span class="caption-overlay"><span class="dot"></span>From your couch · 11:00 AM</span>
+                    </div>
+                    <div class="split-text">
+                        <span class="label sage">§ I · How it works</span>
+                        <h3>Care that comes <em>to you,</em> not the other way around.</h3>
+                        <p>
+                            From a chest concern at breakfast to a refill before
+                            lunch — the visit, the prescription, the lab
+                            requisition, and the follow-up all happen in the
+                            same morning, from wherever you happen to be.
+                        </p>
+                        <div class="checks">
+                            <div class="item">Adaptive intake organizes your concern before the visit</div>
+                            <div class="item">Real video visit with an Ontario-licensed family physician</div>
+                            <div class="item">Prescriptions sent direct to your local pharmacy</div>
+                            <div class="item">Results, requisitions, and follow-ups all land in one record</div>
+                        </div>
+                        <p class="footnote">
+                            Average visit time, twelve minutes. Average paperwork
+                            after the visit, zero.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="team-feature" id="team">
+            <div class="team-image">
+                <img src="../images/landing/northstar-care-team.png" alt="The Northstar care team — diverse Ontario-licensed family physicians and clinicians" loading="lazy">
+            </div>
+            <div class="team-meta">
+                <div class="shell">
+                    <div class="team-meta-grid">
+                        <div>
+                            <span class="label" style="color: rgba(250,246,238,0.55); display:inline-block; margin-bottom:14px;">§ II · The practice</span>
+                            <h3>Real clinicians. <em>Care · Compassion · Community.</em></h3>
+                            <p class="dek">
+                                Northstar's founding clinicians are Ontario-licensed
+                                family physicians and internists who chose this
+                                practice because they wanted to actually finish
+                                what they started — instead of handing every
+                                follow-up off to someone else.
+                            </p>
+                        </div>
+                        <div class="meta-stats">
+                            <div class="stat">
+                                <div class="v"><em>17</em>+</div>
+                                <div class="l">Founding clinicians, growing</div>
+                            </div>
+                            <div class="stat">
+                                <div class="v"><em>12</em>+</div>
+                                <div class="l">Years average experience</div>
+                            </div>
+                            <div class="stat">
+                                <div class="v"><em>100</em>%</div>
+                                <div class="l">CPSO-licensed in Ontario</div>
+                            </div>
+                            <div class="stat">
+                                <div class="v"><em>0</em></div>
+                                <div class="l">Out-of-province video shifts</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section cream" id="records">
+            <div class="shell">
+                <div class="split flip">
+                    <div class="split-image">
+                        <img src="../images/landing/northstar-doctor-imaging.png" alt="A Northstar physician reviewing chest imaging on a tablet, with the result attached to the same patient record" loading="lazy">
+                        <span class="caption-overlay"><span class="dot"></span>Reviewed · attached to record</span>
+                    </div>
+                    <div class="split-text">
+                        <span class="label sage">§ III · One record</span>
+                        <h3>Visits, results, and imaging — <em>in the same place.</em></h3>
+                        <p>
+                            Most patient portals ship a "view in PDF" button.
+                            Northstar parses your DICOM imaging, renders it
+                            properly, and attaches it to the same encounter as
+                            the visit that ordered it — with plain-English
+                            radiology context next to the clinical wording.
+                        </p>
+                        <div class="checks">
+                            <div class="item">17 active FHIR R4 resource types, one connected chart</div>
+                            <div class="item">DICOM viewer with proper window/level controls</div>
+                            <div class="item">Lab requisitions routed to the pharmacy or imaging clinic of your choice</div>
+                            <div class="item">Lock Box supported · audit-logged on every read &amp; write</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="story">
+            <div class="shell">
+                <div class="testimonial">
+                    <div class="testimonial-image">
+                        <img src="../images/landing/northstar-patient-home.png" alt="Maria S., a Northstar patient in her Sault Ste. Marie home" loading="lazy">
+                    </div>
+                    <div class="testimonial-quote">
+                        <span class="label clay">§ A patient · Sault Ste. Marie</span>
+                        <blockquote>
+                            The visit didn't start at "from the top." It started
+                            at "I've read your story. Let's talk about it." That
+                            was the first time in three years I felt like I
+                            actually had a doctor.
+                        </blockquote>
+                        <div class="attribution">
+                            <div class="who">
+                                <div class="nm">Maria S.</div>
+                                <div class="role">Sault Ste. Marie · Northstar patient since April 2026</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section paper-2" id="membership">
+            <div class="shell">
+                <div class="section-head">
+                    <span class="eyebrow"><span class="dot"></span>Pricing</span>
+                    <h2 class="h2">Insured care stays free. <em>Northstar+</em> keeps it connected.</h2>
+                    <p class="dek">
+                        Medically necessary OHIP visits don't depend on the
+                        membership. Northstar+ is for the parts of care that
+                        happen between visits.
+                    </p>
+                </div>
+
+                <div class="tiers">
+                    <article class="tier">
+                        <div class="tier-name">OHIP Care <span class="tier-tag">Included</span></div>
+                        <h3>Included with valid OHIP</h3>
+                        <div class="price"><span class="amt">$0</span><span class="int">/ included</span></div>
+                        <p class="summary">
+                            Real visits with Ontario-licensed physicians and a
+                            connected care record across encounters.
+                        </p>
+                        <ul>
+                            <li>New Issue and Existing Issue visits</li>
+                            <li>Account access for intake, booking, follow-through</li>
+                            <li>Notification when results arrive</li>
+                            <li>Records connected across visits</li>
+                        </ul>
+                        <a href="https://northstarmed.ca/patient/register?launch_booking=1&amp;return_to=%2Fenhanced-diagnostic" class="btn outline">
+                            Create your account <span class="arrow">→</span>
+                        </a>
+                    </article>
+
+                    <article class="tier featured">
+                        <div class="tier-name">Northstar+ <span class="tier-tag">Launch membership</span></div>
+                        <h3>The <em>continuity</em> layer</h3>
+                        <div class="price"><span class="amt">$49.95</span><span class="int">/ month</span></div>
+                        <p class="summary">
+                            For people who want their care to stay with them —
+                            between visits, between clinicians, between life events.
+                        </p>
+                        <ul>
+                            <li>24/7 records access through your account</li>
+                            <li>Faster, direct result access</li>
+                            <li>Stay Ahead screening &amp; prevention</li>
+                            <li>Choose a specific provider and time</li>
+                            <li>Doctor notes included</li>
+                        </ul>
+                        <a href="https://northstarmed.ca/patient/billing/membership" class="btn">
+                            Read about Northstar+ <span class="arrow">→</span>
+                        </a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="faq">
+            <div class="shell">
+                <div class="section-head">
+                    <span class="eyebrow"><span class="dot"></span>FAQ</span>
+                    <h2 class="h2">Common questions, <em>plainly answered.</em></h2>
+                </div>
+                <div class="faq">
+                    
+                    <article class="faq-item">
+                        <div class="q-num">Q.01</div>
+                        <div>
+                            <div class="q-text">Is Northstar OHIP-covered?</div>
+                            <div class="a-text">Northstar is being built for Ontario primary care, but the current demo signup flow does not confirm insured eligibility yet.</div>
+                        </div>
+                    </article>
+                    
+                    <article class="faq-item">
+                        <div class="q-num">Q.02</div>
+                        <div>
+                            <div class="q-text">Do I need Northstar+ to use Northstar?</div>
+                            <div class="a-text">No. Patients can start with New Issue and Existing Issue care without Northstar+. Northstar+ is the more connected ongoing-care layer.</div>
+                        </div>
+                    </article>
+                    
+                    <article class="faq-item">
+                        <div class="q-num">Q.03</div>
+                        <div>
+                            <div class="q-text">Do I need my OHIP card right away?</div>
+                            <div class="a-text">No. For the current demo flow, patients can create an account and explore the platform without OHIP verification at sign-up.</div>
+                        </div>
+                    </article>
+                    
+                    <article class="faq-item">
+                        <div class="q-num">Q.04</div>
+                        <div>
+                            <div class="q-text">What is Northstar+?</div>
+                            <div class="a-text">Northstar+ is the more connected ongoing-care layer of Northstar. At launch it includes 24/7 records access, faster result access, Stay Ahead, more booking control, and included doctor notes.</div>
+                        </div>
+                    </article>
+                    
+                    <article class="faq-item">
+                        <div class="q-num">Q.05</div>
+                        <div>
+                            <div class="q-text">What happens before launch day?</div>
+                            <div class="a-text">Patients will be able to create an account, complete intake, and reserve real opening week appointment times.</div>
+                        </div>
+                    </article>
+                    
+                </div>
+            </div>
+        </section>
+
+        <section class="signoff">
+            <div class="signoff-grid">
+                <div class="signoff-image">
+                    <img src="../images/landing/northstar-hero-doctor.png" alt="A Northstar clinician ready to see a patient" loading="lazy">
+                </div>
+                <div class="signoff-content">
+                    <span class="eyebrow"><span class="dot" style="background:#c8d4be;"></span>Begin</span>
+                    <h2>A morning with <em>a real family doctor.</em></h2>
+                    <p class="dek">
+                        Reserve an opening-week visit in Sault Ste. Marie, or
+                        join the waitlist for your town. Bring a real family
+                        doctor back into your morning — and into the year that
+                        follows.
+                    </p>
+                    <div class="actions">
+                        <a href="https://northstarmed.ca/patient/register?launch_booking=1&amp;return_to=%2Fenhanced-diagnostic" class="btn large">
+                            Reserve opening week <span class="arrow">→</span>
+                        </a>
+                        <a href="https://northstarmed.ca/patient/billing/membership" class="btn outline large">
+                            Read about Northstar+
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="colophon">
+        <div class="shell">
+            <div class="colophon-top">
+                <div>
+                    <a href="../" class="brand">
+                        <svg class="brand-mark" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2 L13.6 9.4 L21 11 L13.6 12.6 L12 20 L10.4 12.6 L3 11 L10.4 9.4 Z"/></svg>
+                        <span class="brand-text">Northstar<em>.</em></span>
+                    </a>
+                    <p class="colophon-summary">
+                        Online primary care for Ontario. Real clinicians,
+                        connected records, and a relationship that stays with
+                        you. Sault Ste. Marie now, the rest of the province
+                        through 2026 and 2027.
+                    </p>
+                </div>
+                <div class="colophon-col">
+                    <h4>The practice</h4>
+                    <ul>
+                        <li><a href="#how">How it works</a></li>
+                        <li><a href="#team">Our practice</a></li>
+                        <li><a href="#story">A patient's morning</a></li>
+                        <li><a href="#membership">Pricing</a></li>
+                    </ul>
+                </div>
+                <div class="colophon-col">
+                    <h4>Account</h4>
+                    <ul>
+                        <li><a href="https://northstarmed.ca/patient/login">Patient sign in</a></li>
+                        <li><a href="https://northstarmed.ca/doctor/login">Provider sign in</a></li>
+                        <li><a href="https://northstarmed.ca/patient/register?launch_booking=1&amp;return_to=%2Fenhanced-diagnostic">Reserve opening week</a></li>
+                    </ul>
+                </div>
+                <div class="colophon-col">
+                    <h4>About</h4>
+                    <ul>
+                        <li><a href="#">Our practice</a></li>
+                        <li><a href="#">For clinicians</a></li>
+                        <li><a href="#">Press</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="colophon-bottom">
+                <span>© 2026 Northstar Medical · Sault Ste. Marie, ON</span>
+                <div class="legal">
+                    <a href="#">Privacy</a>
+                    <a href="#">Terms</a>
+                    <a href="#">PHIPA compliance</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script nonce="static">
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobileMenu');
+            const toggle = document.querySelector('.menu-toggle');
+            const isOpen = menu.classList.toggle('active');
+            document.body.style.overflow = isOpen ? 'hidden' : '';
+            menu.setAttribute('aria-hidden', isOpen ? 'false' : 'true');
+            if (toggle) toggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+        }
+
+        window.addEventListener('keydown', (event) => {
+            if (event.key === 'Escape') {
+                const menu = document.getElementById('mobileMenu');
+                if (menu && menu.classList.contains('active')) toggleMobileMenu();
+            }
+        });
+
+        document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+            anchor.addEventListener('click', (event) => {
+                const href = anchor.getAttribute('href');
+                if (!href || href === '#') return;
+                const target = document.querySelector(href);
+                if (!target) return;
+                event.preventDefault();
+                const headerHeight = document.querySelector('.site-header')?.offsetHeight || 80;
+                const top = target.getBoundingClientRect().top + window.pageYOffset - headerHeight - 8;
+                window.scrollTo({ top, behavior: 'smooth' });
+            });
+        });
+
+    </script>
+</body>
+</html>

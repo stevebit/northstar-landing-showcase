@@ -1,0 +1,810 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Northstar Medical — Built in Ontario for Ontario.</title>
+    <meta name="description" content="Northstar is online primary care built in Ontario, for Ontario. Ontario-licensed clinicians, OHIP-friendly visits, PHIPA-aligned records, and a province-wide care record built on FHIR R4.">
+
+    <link rel="manifest" href="#">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="Northstar Medical">
+    <meta name="theme-color" content="#1d4631">
+    <link rel="apple-touch-icon" href="#">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;600;700&family=IBM+Plex+Serif:ital,wght@0,300;0,400;0,500;0,600;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../css/landing-ontario.css?v=1">
+    <link rel="stylesheet" href="../css/mobile-ios.css">
+
+</head>
+<body>
+    
+<style nonce="static">
+    .showcase-bar {
+        background: #0a0a0a;
+        color: #fff;
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+        font-size: 13px;
+        line-height: 1.3;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+        position: relative;
+        z-index: 200;
+    }
+    .showcase-bar-inner {
+        max-width: 1320px;
+        margin: 0 auto;
+        padding: 12px 24px;
+        display: flex;
+        align-items: center;
+        gap: 18px;
+        flex-wrap: wrap;
+    }
+    .showcase-bar a.back {
+        color: rgba(255, 255, 255, 0.85);
+        text-decoration: none;
+        font-weight: 500;
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        padding: 6px 10px;
+        border-radius: 6px;
+        transition: background 160ms ease, color 160ms ease;
+    }
+    .showcase-bar a.back:hover { background: rgba(255, 255, 255, 0.1); color: #fff; }
+    .showcase-bar .meta {
+        display: inline-flex; align-items: baseline; gap: 10px;
+        color: rgba(255, 255, 255, 0.65);
+        flex: 1 1 auto;
+        min-width: 0;
+    }
+    .showcase-bar .meta .nm {
+        color: #fff; font-weight: 600; font-size: 14px;
+    }
+    .showcase-bar .meta .tg {
+        color: rgba(255, 255, 255, 0.6); font-style: italic;
+        white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+    }
+    .showcase-bar .swatch {
+        display: inline-block; width: 12px; height: 12px;
+        border-radius: 50%;
+        margin-right: 4px;
+        vertical-align: middle;
+        border: 1px solid rgba(255, 255, 255, 0.25);
+    }
+    .showcase-bar .vote {
+        display: inline-flex; align-items: center; gap: 8px;
+    }
+    .showcase-bar .vote .count {
+        font-variant-numeric: tabular-nums;
+        font-weight: 600;
+        background: rgba(255, 255, 255, 0.1);
+        color: #fff;
+        padding: 4px 10px; border-radius: 999px;
+        font-size: 12px;
+    }
+    .showcase-bar button.vote-btn {
+        appearance: none; border: 0;
+        background: #fff; color: #0a0a0a;
+        font: inherit; font-weight: 600;
+        padding: 7px 14px; border-radius: 999px;
+        cursor: pointer;
+        transition: background 160ms ease, color 160ms ease, opacity 160ms ease;
+    }
+    .showcase-bar button.vote-btn:hover { background: #d4dccd; }
+    .showcase-bar button.vote-btn.voted {
+        background: rgba(255, 255, 255, 0.12);
+        color: #fff;
+        cursor: default;
+    }
+    .showcase-bar button.vote-btn:disabled { opacity: 0.6; cursor: progress; }
+    .showcase-bar .toast {
+        margin-left: 6px; font-size: 12px;
+        color: rgba(255, 255, 255, 0.85);
+        opacity: 0; transition: opacity 200ms ease;
+    }
+    .showcase-bar .toast.show { opacity: 1; }
+    @media (max-width: 720px) {
+        .showcase-bar-inner { padding: 10px 14px; gap: 10px; }
+        .showcase-bar .meta .tg { display: none; }
+    }
+</style>
+
+<div class="showcase-bar" role="region" aria-label="Northstar landing showcase">
+    <div class="showcase-bar-inner">
+        <a class="back" href="../" aria-label="Back to all designs">
+            ← All designs
+        </a>
+        <div class="meta">
+            <span class="swatch" style="background: #1d4631"></span>
+            <span class="nm">Ontario</span>
+            <span class="tg">Built in Ontario.</span>
+        </div>
+        <div class="vote">
+            <span class="count" data-showcase-count>Cast your vote →</span>
+            <a class="vote-btn" href="REPLACE_WITH_YOUR_GOOGLE_FORM_URL" target="_blank" rel="noopener noreferrer" data-vote-slug="ontario">Vote on the form ↗</a>
+            
+        </div>
+    </div>
+</div>
+
+
+    <a href="#main" class="skip-link">Skip to main content</a>
+
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+        <defs>
+            <symbol id="ontario-map" viewBox="0 0 500 460">
+                <path class="ontario-path" d="
+                    M 50 60
+                    Q 200 30, 380 55
+                    L 440 80
+                    L 458 180
+                    L 408 240
+                    L 388 295
+                    Q 365 320, 320 318
+                    L 296 372
+                    L 286 412
+                    Q 245 440, 188 432
+                    L 138 414
+                    L 78 384
+                    Q 52 354, 62 318
+                    Q 60 280, 72 240
+                    L 58 200
+                    L 48 150
+                    Z"/>
+                <ellipse class="lake-path" cx="100" cy="380" rx="42" ry="18" transform="rotate(-12 100 380)"/>
+                <ellipse class="lake-path" cx="180" cy="430" rx="55" ry="14" transform="rotate(-4 180 430)"/>
+                <ellipse class="lake-path" cx="280" cy="430" rx="32" ry="12"/>
+                <ellipse class="lake-path" cx="340" cy="395" rx="28" ry="10" transform="rotate(20 340 395)"/>
+            </symbol>
+            <symbol id="seal-leaf" viewBox="0 0 24 24">
+                <path d="M12 2 L13.2 9 L20 7.5 L15.5 12 L20 16.5 L13.2 15 L12 22 L10.8 15 L4 16.5 L8.5 12 L4 7.5 L10.8 9 Z" fill="currentColor"/>
+            </symbol>
+            <symbol id="brand-trillium" viewBox="0 0 28 28">
+                <path d="M14 2 L17 11 L26 14 L17 17 L14 26 L11 17 L2 14 L11 11 Z" fill="currentColor"/>
+            </symbol>
+        </defs>
+    </svg>
+
+    <header class="site-header">
+        <div class="site-header-strap">
+            <div class="shell row">
+                <div class="left">
+                    <span><svg class="seal" aria-hidden="true"><use href="#seal-leaf"/></svg> Built in Ontario · Licensed in Ontario</span>
+                </div>
+                <div class="right">
+                    <span>Sault Ste. Marie · Live</span>
+                    <span>Greater Sudbury · Q3 2026</span>
+                    <span>Toronto · Q3 2027</span>
+                </div>
+            </div>
+        </div>
+        <div class="shell site-header-main">
+            <a href="../" class="brand" aria-label="Northstar Medical home">
+                <svg class="brand-mark" aria-hidden="true"><use href="#brand-trillium"/></svg>
+                <span class="brand-text">Northstar<em>.</em></span>
+            </a>
+            <nav class="nav" aria-label="Primary navigation">
+                <a href="#commitments">Commitments</a>
+                <a href="#coverage">Coverage</a>
+                <a href="#story">A morning in care</a>
+                <a href="#membership">Pricing</a>
+                <a href="#faq">FAQ</a>
+            </nav>
+            <div class="header-actions">
+                <a href="https://northstarmed.ca/patient/login" class="signin">Sign in</a>
+                <a href="https://northstarmed.ca/patient/register?launch_booking=1&amp;return_to=%2Fenhanced-diagnostic" class="btn pine">Reserve opening week</a>
+            </div>
+            <button class="menu-toggle" type="button" onclick="toggleMobileMenu()" aria-label="Open menu" aria-controls="mobileMenu" aria-expanded="false">≡</button>
+        </div>
+    </header>
+
+    <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+        <div class="mobile-menu-header">
+            <a href="../" class="brand">
+                <svg class="brand-mark" aria-hidden="true"><use href="#brand-trillium"/></svg>
+                <span class="brand-text">Northstar<em>.</em></span>
+            </a>
+            <button class="mobile-menu-close" type="button" onclick="toggleMobileMenu()" aria-label="Close menu">×</button>
+        </div>
+        <div class="mobile-menu-links">
+            <a href="#commitments" onclick="toggleMobileMenu()">Commitments</a>
+            <a href="#coverage" onclick="toggleMobileMenu()">Coverage</a>
+            <a href="#story" onclick="toggleMobileMenu()">A morning in care</a>
+            <a href="#membership" onclick="toggleMobileMenu()">Pricing</a>
+            <a href="#faq" onclick="toggleMobileMenu()">FAQ</a>
+        </div>
+        <div class="mobile-menu-actions">
+            <a href="https://northstarmed.ca/patient/login" class="btn outline large">Sign in</a>
+            <a href="https://northstarmed.ca/patient/register?launch_booking=1&amp;return_to=%2Fenhanced-diagnostic" class="btn pine large">Reserve opening week</a>
+        </div>
+    </div>
+
+    <main id="main">
+
+        <section class="hero">
+            <div class="shell">
+                <div class="hero-grid">
+                    <div class="hero-left">
+                        <span class="eyebrow">
+                            <svg class="seal" aria-hidden="true"><use href="#seal-leaf"/></svg>
+                            Built in Ontario · For Ontario
+                        </span>
+                        <h1 class="h1">
+                            A family doctor for the <em>whole province.</em>
+                        </h1>
+                        <p class="dek">
+                            Northstar is online primary care built in Ontario, by
+                            Ontarians, for the people who live here. Real
+                            Ontario-licensed physicians. OHIP-friendly visits.
+                            PHIPA-aligned records. A province-wide care system,
+                            opening town by town.
+                        </p>
+                        <div class="hero-cta">
+                            <a href="https://northstarmed.ca/patient/register?launch_booking=1&amp;return_to=%2Fenhanced-diagnostic" class="btn pine large">
+                                Reserve opening week <span class="arrow">→</span>
+                            </a>
+                            <a href="https://northstarmed.ca/patient/billing/membership" class="btn ghost">
+                                Read about Northstar+
+                            </a>
+                        </div>
+
+                        <div class="hero-credentials">
+                            <div class="cred">
+                                <div class="l">Licensure</div>
+                                <div class="v">CPSO virtual care</div>
+                            </div>
+                            <div class="cred">
+                                <div class="l">Privacy</div>
+                                <div class="v">PHIPA aligned</div>
+                            </div>
+                            <div class="cred">
+                                <div class="l">Coverage</div>
+                                <div class="v">OHIP friendly</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="hero-right">
+                        <div class="map-overlay">
+                            <span class="label copper">Live · 1 town</span>
+                            <span class="label lake">Coming · 11 more</span>
+                        </div>
+
+                        <div class="map-wrap">
+                            <svg viewBox="0 0 500 460" aria-label="Map of Ontario showing where Northstar is launching">
+                                <use href="#ontario-map"/>
+                                
+                                <circle class="city-dot live" cx="160" cy="365" r="6.5"/>
+                                <circle class="city-dot" cx="220" cy="365" r="4.5"/>
+                                <circle class="city-dot" cx="100" cy="370" r="4.5"/>
+                                <circle class="city-dot" cx="245" cy="350" r="4"/>
+                                <circle class="city-dot" cx="185" cy="335" r="4"/>
+                                <circle class="city-dot" cx="320" cy="395" r="4.5"/>
+                                <circle class="city-dot" cx="248" cy="412" r="5"/>
+                                <circle class="city-dot" cx="220" cy="420" r="3.5"/>
+                                <circle class="city-dot" cx="200" cy="425" r="3.5"/>
+                                <circle class="city-dot" cx="178" cy="425" r="3.5"/>
+                                <circle class="city-dot" cx="150" cy="425" r="3.5"/>
+                            </svg>
+                        </div>
+
+                        <div class="map-foot">
+                            <span>Province-wide rollout · 2026 → 2027</span>
+                            <svg class="seal" aria-hidden="true"><use href="#brand-trillium"/></svg>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="trust">
+            <div class="shell">
+                <div class="trust-row">
+                    <span class="item">CPSO virtual care</span>
+                    <span class="item">PHIPA aligned</span>
+                    <span class="item">OHIP friendly</span>
+                    <span class="item">FHIR R4 records</span>
+                    <span class="item">DIN-validated Rx</span>
+                    <span class="item">Ontario data residency</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="commitments">
+            <div class="shell">
+                <div class="section-head">
+                    <span class="label">§ I · Provincial commitments</span>
+                    <div>
+                        <h2>What it means to be <em>built in Ontario.</em></h2>
+                        <p class="dek">
+                            Four commitments that shape how Northstar is built —
+                            and four things we will not compromise on as we open
+                            across the province.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="commitments">
+                    <article class="commitment">
+                        <div class="num">No. 01 · Licensure</div>
+                        <h3>Every visit with an <em>Ontario-licensed</em> physician.</h3>
+                        <p>
+                            Visits are with real, CPSO-licensed Ontario
+                            physicians. Not nurse-only triage. Not out-of-province
+                            video. Not AI-only diagnosis. Care that meets the
+                            standards of the province it serves.
+                        </p>
+                        <p class="footnote">CPSO Virtual Care compliant · Ontario residency required</p>
+                    </article>
+
+                    <article class="commitment">
+                        <div class="num">No. 02 · Privacy</div>
+                        <h3>Your record stays <em>in the province.</em></h3>
+                        <p>
+                            Personal health information stored in Canadian Azure
+                            data centers. PHIPA-aligned consent, encryption, and
+                            audit logging. Lock Box supported. The same
+                            standards your hospital chart is held to.
+                        </p>
+                        <p class="footnote">PHIPA aligned · AES-256 at rest and in transit · Lock Box supported</p>
+                    </article>
+
+                    <article class="commitment">
+                        <div class="num">No. 03 · Coverage</div>
+                        <h3>Insured visits stay <em>OHIP-friendly.</em></h3>
+                        <p>
+                            Medically necessary visits with valid OHIP. No
+                            paywall in front of insured care. The membership
+                            (Northstar+) exists for the parts of care that
+                            happen between visits — not to gatekeep the parts
+                            that should be free.
+                        </p>
+                        <p class="footnote">OHIP visits at $0 · Northstar+ is opt-in</p>
+                    </article>
+
+                    <article class="commitment">
+                        <div class="num">No. 04 · Records</div>
+                        <h3>One record for <em>your whole province.</em></h3>
+                        <p>
+                            Visits, results, prescriptions, imaging, and messages
+                            in one connected FHIR R4 record. As we open new
+                            towns, your record opens with you. Move within
+                            Ontario, keep the same family doctor.
+                        </p>
+                        <p class="footnote">17 FHIR resource types · 65 connected tables · Audit-logged</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section warm" id="coverage">
+            <div class="shell">
+                <div class="section-head">
+                    <span class="label copper">§ II · Provincial rollout</span>
+                    <div>
+                        <h2>Opening across Ontario, <em>town by town.</em></h2>
+                        <p class="dek">
+                            Northstar opens in Sault Ste. Marie this spring, then
+                            expands across the province through 2026 and 2027.
+                            Each opening adds Ontario clinicians, shrinks
+                            waitlists in nearby communities, and brings
+                            connected primary care to people who haven't had a
+                            family doctor in years.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="coverage">
+                    <div class="coverage-map">
+                        <svg viewBox="0 0 500 460" aria-label="Map of Ontario showing live and upcoming Northstar communities">
+                            <use href="#ontario-map"/>
+                            <circle class="city-dot live" cx="160" cy="365" r="7"/>
+                            <circle class="city-dot" cx="220" cy="365" r="5"/>
+                            <circle class="city-dot" cx="100" cy="370" r="5"/>
+                            <circle class="city-dot" cx="245" cy="350" r="4.5"/>
+                            <circle class="city-dot" cx="185" cy="335" r="4.5"/>
+                            <circle class="city-dot" cx="320" cy="395" r="5"/>
+                            <circle class="city-dot" cx="248" cy="412" r="5.5"/>
+                            <circle class="city-dot" cx="220" cy="420" r="4"/>
+                            <circle class="city-dot" cx="200" cy="425" r="4"/>
+                            <circle class="city-dot" cx="178" cy="425" r="4"/>
+                            <circle class="city-dot" cx="150" cy="425" r="4"/>
+
+                            <text x="170" y="362" font-family="IBM Plex Mono" font-size="10" font-weight="600" fill="#b06a3b">Sault Ste. Marie</text>
+                            <text x="252" y="362" font-family="IBM Plex Mono" font-size="9" fill="#1d4631">Sudbury</text>
+                            <text x="60" y="385" font-family="IBM Plex Mono" font-size="9" fill="#1d4631">Thunder Bay</text>
+                            <text x="252" y="408" font-family="IBM Plex Mono" font-size="9" fill="#1d4631">Toronto</text>
+                            <text x="328" y="392" font-family="IBM Plex Mono" font-size="9" fill="#1d4631">Ottawa</text>
+                        </svg>
+                    </div>
+
+                    <div class="coverage-list">
+                        <div class="place">
+                            <span class="num">01</span>
+                            <span class="city">Sault Ste. Marie</span>
+                            <span class="pop">73K</span>
+                            <span class="status live">● Live</span>
+                        </div>
+                        <div class="place">
+                            <span class="num">02</span>
+                            <span class="city">Greater Sudbury</span>
+                            <span class="pop">170K</span>
+                            <span class="status soon">Q3 2026</span>
+                        </div>
+                        <div class="place">
+                            <span class="num">03</span>
+                            <span class="city">Thunder Bay</span>
+                            <span class="pop">108K</span>
+                            <span class="status soon">Q4 2026</span>
+                        </div>
+                        <div class="place">
+                            <span class="num">04</span>
+                            <span class="city">North Bay</span>
+                            <span class="pop">52K</span>
+                            <span class="status soon">Q4 2026</span>
+                        </div>
+                        <div class="place">
+                            <span class="num">05</span>
+                            <span class="city">Timmins</span>
+                            <span class="pop">41K</span>
+                            <span class="status soon">Q4 2026</span>
+                        </div>
+                        <div class="place">
+                            <span class="num">06</span>
+                            <span class="city">Sarnia</span>
+                            <span class="pop">72K</span>
+                            <span class="status soon">Q1 2027</span>
+                        </div>
+                        <div class="place">
+                            <span class="num">07</span>
+                            <span class="city">Windsor</span>
+                            <span class="pop">230K</span>
+                            <span class="status soon">Q1 2027</span>
+                        </div>
+                        <div class="place">
+                            <span class="num">08</span>
+                            <span class="city">London</span>
+                            <span class="pop">422K</span>
+                            <span class="status soon">Q1 2027</span>
+                        </div>
+                        <div class="place">
+                            <span class="num">09</span>
+                            <span class="city">Kitchener–Waterloo</span>
+                            <span class="pop">575K</span>
+                            <span class="status soon">Q2 2027</span>
+                        </div>
+                        <div class="place">
+                            <span class="num">10</span>
+                            <span class="city">Hamilton</span>
+                            <span class="pop">579K</span>
+                            <span class="status soon">Q2 2027</span>
+                        </div>
+                        <div class="place">
+                            <span class="num">11</span>
+                            <span class="city">Toronto · GTA</span>
+                            <span class="pop">2.93M</span>
+                            <span class="status soon">Q3 2027</span>
+                        </div>
+                        <div class="place">
+                            <span class="num">12</span>
+                            <span class="city">Ottawa</span>
+                            <span class="pop">1.02M</span>
+                            <span class="status soon">Q3 2027</span>
+                        </div>
+                        <div class="place">
+                            <span class="num">—</span>
+                            <span class="city">Your town</span>
+                            <span class="pop"></span>
+                            <span class="status waitlist">Waitlist</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="story">
+            <div class="shell">
+                <div class="section-head">
+                    <span class="label">§ III · A morning in care</span>
+                    <div>
+                        <h2>What an Ontario morning looks like, <em>built right.</em></h2>
+                        <p class="dek">
+                            One patient. One Tuesday morning. One connected
+                            record. The way Ontario primary care should work —
+                            and the way Northstar is designed to deliver it.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="story">
+                    <div>
+                        <p class="body-l">
+                            Maria, 34, woke with a tightness in her chest on a
+                            deep breath. She had felt it Sunday afternoon,
+                            ignored it Monday, and decided Tuesday morning that
+                            she was tired of guessing. Instead of calling around,
+                            she opened Northstar and chose <em>New Issue</em>.
+                        </p>
+                        <p class="body-l">
+                            The intake adapted to what she said. Onset Sunday.
+                            Worse on inspiration. No fever, no shortness of
+                            breath at rest. By 8:42 AM her clinician — a CPSO-licensed
+                            Ontario physician — had a one-page clinical brief
+                            on Maria's morning sitting in her chart, ready for
+                            the 11:00 AM video visit.
+                        </p>
+                        <p class="body-l">
+                            By 11:14 AM the visit was over. Atorvastatin refill
+                            sent to her local Sault Ste. Marie pharmacy. Chest
+                            X-ray requisition routed to Algoma Imaging. Two-week
+                            follow-up booked into the chart automatically. Maria
+                            saw all three in her record by lunch — without
+                            chasing a single piece of paper, asking a single
+                            question twice, or making a single phone call.
+                        </p>
+                        <p class="body-l">
+                            That is the Northstar bet — that Ontario primary
+                            care, done right, looks less like a transaction and
+                            more like a morning that takes care of itself.
+                        </p>
+                    </div>
+
+                    <div class="story-card">
+                        <div class="top">
+                            <div class="label">Patient encounter · ENC-2046</div>
+                            <h4><em>Tue Apr 14, 2026 · Sault Ste. Marie</em></h4>
+                        </div>
+                        <div class="body">
+                            <div class="row"><span class="k">Patient</span><span class="v">Maria S., 34</span></div>
+                            <div class="row"><span class="k">Concern</span><span class="v">Pleuritic chest pain · 3 days</span></div>
+                            <div class="row"><span class="k">Provider</span><span class="v">Dr. Sarah Chen, MD · CPSO #102847</span></div>
+                            <div class="row"><span class="k">Visit</span><span class="v">Video · 12 minutes</span></div>
+                            <div class="row"><span class="k">Outcome</span><span class="v">Rx + imaging req + 2-week follow-up</span></div>
+                            <div class="row"><span class="k">Pharmacy</span><span class="v">Shoppers · Sault Ste. Marie</span></div>
+                            <div class="row"><span class="k">Imaging</span><span class="v">Algoma Imaging · result back next day</span></div>
+                        </div>
+                        <div class="seal-row">
+                            <svg aria-hidden="true"><use href="#seal-leaf"/></svg>
+                            Reviewed · Encrypted · Audit-logged · Built in Ontario
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section warm" id="membership">
+            <div class="shell">
+                <div class="section-head">
+                    <span class="label">§ IV · Pricing</span>
+                    <div>
+                        <h2>Insured care stays free. <em>Northstar+</em> keeps it connected.</h2>
+                        <p class="dek">
+                            Medically necessary OHIP visits don't depend on the
+                            membership. Northstar+ exists for the parts of care
+                            that happen between visits.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="tiers">
+                    <article class="tier">
+                        <div class="tier-name">No. 01 · OHIP Care</div>
+                        <h3>Included with valid OHIP</h3>
+                        <div class="price"><span class="amount">$0</span><span class="interval">/ included</span></div>
+                        <p class="summary">
+                            Real visits with Ontario-licensed physicians and a
+                            connected care record across encounters.
+                        </p>
+                        <ul>
+                            <li>New Issue and Existing Issue visits</li>
+                            <li>Account access for intake, booking, follow-through</li>
+                            <li>Notification when results arrive</li>
+                            <li>Records connected across visits</li>
+                        </ul>
+                        <a href="https://northstarmed.ca/patient/register?launch_booking=1&amp;return_to=%2Fenhanced-diagnostic" class="btn outline">
+                            Create your account <span class="arrow">→</span>
+                        </a>
+                    </article>
+
+                    <article class="tier featured">
+                        <div class="tier-name">No. 02 · Northstar+</div>
+                        <h3>The <em>continuity</em> layer</h3>
+                        <div class="price"><span class="amount">$49.95</span><span class="interval">/ month</span></div>
+                        <p class="summary">
+                            For people who want their care to stay with them —
+                            between visits, between clinicians, between
+                            life events.
+                        </p>
+                        <ul>
+                            <li>24/7 records access through your account</li>
+                            <li>Faster, direct result access</li>
+                            <li>Stay Ahead screening &amp; prevention</li>
+                            <li>Choose a specific provider and time</li>
+                            <li>Doctor notes included</li>
+                        </ul>
+                        <a href="https://northstarmed.ca/patient/billing/membership" class="btn pine">
+                            Read about Northstar+ <span class="arrow">→</span>
+                        </a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="faq">
+            <div class="shell">
+                <div class="section-head">
+                    <span class="label">§ V · Plainly answered</span>
+                    <div>
+                        <h2>Common <em>questions,</em> plainly answered.</h2>
+                        <p class="dek">
+                            The questions Ontarians ask first when they hear
+                            about Northstar — answered the way they were
+                            actually asked.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="faq">
+                    
+                    <article class="faq-item">
+                        <div class="q-num">Q.01</div>
+                        <div>
+                            <div class="q-text">Is Northstar OHIP-covered?</div>
+                            <div class="a-text">Northstar is being built for Ontario primary care, but the current demo signup flow does not confirm insured eligibility yet.</div>
+                        </div>
+                    </article>
+                    
+                    <article class="faq-item">
+                        <div class="q-num">Q.02</div>
+                        <div>
+                            <div class="q-text">Do I need Northstar+ to use Northstar?</div>
+                            <div class="a-text">No. Patients can start with New Issue and Existing Issue care without Northstar+. Northstar+ is the more connected ongoing-care layer.</div>
+                        </div>
+                    </article>
+                    
+                    <article class="faq-item">
+                        <div class="q-num">Q.03</div>
+                        <div>
+                            <div class="q-text">Do I need my OHIP card right away?</div>
+                            <div class="a-text">No. For the current demo flow, patients can create an account and explore the platform without OHIP verification at sign-up.</div>
+                        </div>
+                    </article>
+                    
+                    <article class="faq-item">
+                        <div class="q-num">Q.04</div>
+                        <div>
+                            <div class="q-text">What is Northstar+?</div>
+                            <div class="a-text">Northstar+ is the more connected ongoing-care layer of Northstar. At launch it includes 24/7 records access, faster result access, Stay Ahead, more booking control, and included doctor notes.</div>
+                        </div>
+                    </article>
+                    
+                    <article class="faq-item">
+                        <div class="q-num">Q.05</div>
+                        <div>
+                            <div class="q-text">What happens before launch day?</div>
+                            <div class="a-text">Patients will be able to create an account, complete intake, and reserve real opening week appointment times.</div>
+                        </div>
+                    </article>
+                    
+                </div>
+            </div>
+        </section>
+
+        <section class="signoff">
+            <div class="shell-narrow">
+                <span class="eyebrow">
+                    <svg class="seal" aria-hidden="true"><use href="#seal-leaf"/></svg>
+                    Begin
+                </span>
+                <h2>A family doctor for <em>every part of the province.</em></h2>
+                <p class="dek">
+                    Reserve an opening-week visit in Sault Ste. Marie, or join
+                    the waitlist for your town. As we open new communities, your
+                    record opens with you.
+                </p>
+                <div class="actions">
+                    <a href="https://northstarmed.ca/patient/register?launch_booking=1&amp;return_to=%2Fenhanced-diagnostic" class="btn pine large">
+                        Reserve opening week <span class="arrow">→</span>
+                    </a>
+                    <a href="https://northstarmed.ca/patient/billing/membership" class="btn outline large">
+                        Read about Northstar+
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="colophon">
+        <div class="shell">
+            <div class="colophon-top">
+                <div>
+                    <a href="../" class="brand">
+                        <svg class="brand-mark" aria-hidden="true"><use href="#brand-trillium"/></svg>
+                        <span class="brand-text">Northstar<em>.</em></span>
+                    </a>
+                    <p class="colophon-summary">
+                        Online primary care built in Ontario, for Ontario. Real
+                        Ontario clinicians, OHIP-friendly visits, PHIPA-aligned
+                        records, and a province-wide rollout opening through
+                        2026 and 2027.
+                    </p>
+                    <span class="colophon-stamp">
+                        <svg aria-hidden="true"><use href="#seal-leaf"/></svg>
+                        Built in Ontario · Est. 2026
+                    </span>
+                </div>
+                <div class="colophon-col">
+                    <h4>The Practice</h4>
+                    <ul>
+                        <li><a href="#commitments">Commitments</a></li>
+                        <li><a href="#coverage">Coverage</a></li>
+                        <li><a href="#story">A morning in care</a></li>
+                        <li><a href="#membership">Pricing</a></li>
+                    </ul>
+                </div>
+                <div class="colophon-col">
+                    <h4>Account</h4>
+                    <ul>
+                        <li><a href="https://northstarmed.ca/patient/login">Patient sign in</a></li>
+                        <li><a href="https://northstarmed.ca/doctor/login">Provider sign in</a></li>
+                        <li><a href="https://northstarmed.ca/patient/register?launch_booking=1&amp;return_to=%2Fenhanced-diagnostic">Reserve opening week</a></li>
+                    </ul>
+                </div>
+                <div class="colophon-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#">About</a></li>
+                        <li><a href="#">For clinicians</a></li>
+                        <li><a href="#">Press</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="colophon-bottom">
+                <span>© 2026 Northstar Medical · Sault Ste. Marie, ON · ON-licensed primary care</span>
+                <div class="legal">
+                    <a href="#">Privacy</a>
+                    <a href="#">Terms</a>
+                    <a href="#">PHIPA compliance</a>
+                    <a href="#">Provincial coverage</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script nonce="static">
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobileMenu');
+            const toggle = document.querySelector('.menu-toggle');
+            const isOpen = menu.classList.toggle('active');
+            document.body.style.overflow = isOpen ? 'hidden' : '';
+            menu.setAttribute('aria-hidden', isOpen ? 'false' : 'true');
+            if (toggle) toggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+        }
+
+        window.addEventListener('keydown', (event) => {
+            if (event.key === 'Escape') {
+                const menu = document.getElementById('mobileMenu');
+                if (menu && menu.classList.contains('active')) toggleMobileMenu();
+            }
+        });
+
+        document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+            anchor.addEventListener('click', (event) => {
+                const href = anchor.getAttribute('href');
+                if (!href || href === '#') return;
+                const target = document.querySelector(href);
+                if (!target) return;
+                event.preventDefault();
+                const headerHeight = document.querySelector('.site-header')?.offsetHeight || 100;
+                const top = target.getBoundingClientRect().top + window.pageYOffset - headerHeight - 8;
+                window.scrollTo({ top, behavior: 'smooth' });
+            });
+        });
+
+    </script>
+</body>
+</html>

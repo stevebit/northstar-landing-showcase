@@ -1,0 +1,702 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Northstar Medical — A family doctor is not a privilege.</title>
+    <meta name="description" content="A public letter on the right to a family doctor in Ontario, and what we are doing about it. Northstar is online primary care built for the 2.5 million Ontarians who deserve better than a waiting list.">
+
+    <link rel="manifest" href="#">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="Northstar Medical">
+    <meta name="theme-color" content="#a83227">
+    <link rel="apple-touch-icon" href="#">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../css/landing-manifesto.css?v=1">
+    <link rel="stylesheet" href="../css/mobile-ios.css">
+
+</head>
+<body>
+    
+<style nonce="static">
+    .showcase-bar {
+        background: #0a0a0a;
+        color: #fff;
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+        font-size: 13px;
+        line-height: 1.3;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+        position: relative;
+        z-index: 200;
+    }
+    .showcase-bar-inner {
+        max-width: 1320px;
+        margin: 0 auto;
+        padding: 12px 24px;
+        display: flex;
+        align-items: center;
+        gap: 18px;
+        flex-wrap: wrap;
+    }
+    .showcase-bar a.back {
+        color: rgba(255, 255, 255, 0.85);
+        text-decoration: none;
+        font-weight: 500;
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        padding: 6px 10px;
+        border-radius: 6px;
+        transition: background 160ms ease, color 160ms ease;
+    }
+    .showcase-bar a.back:hover { background: rgba(255, 255, 255, 0.1); color: #fff; }
+    .showcase-bar .meta {
+        display: inline-flex; align-items: baseline; gap: 10px;
+        color: rgba(255, 255, 255, 0.65);
+        flex: 1 1 auto;
+        min-width: 0;
+    }
+    .showcase-bar .meta .nm {
+        color: #fff; font-weight: 600; font-size: 14px;
+    }
+    .showcase-bar .meta .tg {
+        color: rgba(255, 255, 255, 0.6); font-style: italic;
+        white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+    }
+    .showcase-bar .swatch {
+        display: inline-block; width: 12px; height: 12px;
+        border-radius: 50%;
+        margin-right: 4px;
+        vertical-align: middle;
+        border: 1px solid rgba(255, 255, 255, 0.25);
+    }
+    .showcase-bar .vote {
+        display: inline-flex; align-items: center; gap: 8px;
+    }
+    .showcase-bar .vote .count {
+        font-variant-numeric: tabular-nums;
+        font-weight: 600;
+        background: rgba(255, 255, 255, 0.1);
+        color: #fff;
+        padding: 4px 10px; border-radius: 999px;
+        font-size: 12px;
+    }
+    .showcase-bar button.vote-btn {
+        appearance: none; border: 0;
+        background: #fff; color: #0a0a0a;
+        font: inherit; font-weight: 600;
+        padding: 7px 14px; border-radius: 999px;
+        cursor: pointer;
+        transition: background 160ms ease, color 160ms ease, opacity 160ms ease;
+    }
+    .showcase-bar button.vote-btn:hover { background: #d4dccd; }
+    .showcase-bar button.vote-btn.voted {
+        background: rgba(255, 255, 255, 0.12);
+        color: #fff;
+        cursor: default;
+    }
+    .showcase-bar button.vote-btn:disabled { opacity: 0.6; cursor: progress; }
+    .showcase-bar .toast {
+        margin-left: 6px; font-size: 12px;
+        color: rgba(255, 255, 255, 0.85);
+        opacity: 0; transition: opacity 200ms ease;
+    }
+    .showcase-bar .toast.show { opacity: 1; }
+    @media (max-width: 720px) {
+        .showcase-bar-inner { padding: 10px 14px; gap: 10px; }
+        .showcase-bar .meta .tg { display: none; }
+    }
+</style>
+
+<div class="showcase-bar" role="region" aria-label="Northstar landing showcase">
+    <div class="showcase-bar-inner">
+        <a class="back" href="../" aria-label="Back to all designs">
+            ← All designs
+        </a>
+        <div class="meta">
+            <span class="swatch" style="background: #a83227"></span>
+            <span class="nm">Manifesto</span>
+            <span class="tg">The right to a doctor.</span>
+        </div>
+        <div class="vote">
+            <span class="count" data-showcase-count>Cast your vote →</span>
+            <a class="vote-btn" href="REPLACE_WITH_YOUR_GOOGLE_FORM_URL" target="_blank" rel="noopener noreferrer" data-vote-slug="manifesto">Vote on the form ↗</a>
+            
+        </div>
+    </div>
+</div>
+
+
+    <a href="#main" class="skip-link">Skip to main content</a>
+
+    <header class="masthead">
+        <div class="shell masthead-row">
+            <a href="../" class="brand" aria-label="Northstar Medical home">
+                <svg class="brand-mark" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 2 L13.6 9.4 L21 11 L13.6 12.6 L12 20 L10.4 12.6 L3 11 L10.4 9.4 Z"/>
+                </svg>
+                <span class="brand-text">Northstar<em>.</em></span>
+            </a>
+            <nav class="nav" aria-label="Primary navigation">
+                <a href="#case">The case</a>
+                <a href="#manifesto">The manifesto</a>
+                <a href="#answer">Our answer</a>
+                <a href="#membership">Pricing</a>
+                <a href="#faq">FAQ</a>
+            </nav>
+            <div class="header-actions">
+                <a href="https://northstarmed.ca/patient/login" class="signin">Sign in</a>
+                <a href="https://northstarmed.ca/patient/register?launch_booking=1&amp;return_to=%2Fenhanced-diagnostic" class="btn oxide">Add your name</a>
+            </div>
+            <button class="menu-toggle" type="button" onclick="toggleMobileMenu()" aria-label="Open menu" aria-controls="mobileMenu" aria-expanded="false">≡</button>
+        </div>
+    </header>
+
+    <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+        <div class="mobile-menu-header">
+            <a href="../" class="brand"><span class="brand-text">Northstar<em>.</em></span></a>
+            <button class="mobile-menu-close" type="button" onclick="toggleMobileMenu()" aria-label="Close menu">×</button>
+        </div>
+        <div class="mobile-menu-links">
+            <a href="#case" onclick="toggleMobileMenu()">The case</a>
+            <a href="#manifesto" onclick="toggleMobileMenu()">The manifesto</a>
+            <a href="#answer" onclick="toggleMobileMenu()">Our answer</a>
+            <a href="#membership" onclick="toggleMobileMenu()">Pricing</a>
+            <a href="#faq" onclick="toggleMobileMenu()">FAQ</a>
+        </div>
+        <div class="mobile-menu-actions">
+            <a href="https://northstarmed.ca/patient/login" class="btn outline large">Sign in</a>
+            <a href="https://northstarmed.ca/patient/register?launch_booking=1&amp;return_to=%2Fenhanced-diagnostic" class="btn oxide large">Add your name</a>
+        </div>
+    </div>
+
+    <main id="main">
+
+        <section class="hero">
+            <div class="shell">
+                <div class="hero-strap">
+                    <span class="left">A public letter on primary care in Ontario</span>
+                    <span class="right">Sault Ste. Marie · Tuesday, May 5, 2026</span>
+                </div>
+
+                <h1 class="hero-headline">
+                    A family doctor is <em>not</em> a privilege.
+                </h1>
+
+                <div class="hero-attrib">
+                    <div class="left">
+                        It is — and always was — supposed to be the basic
+                        guarantee of the healthcare system Ontarians built and
+                        Ontarians paid for. We are letting that guarantee fail
+                        in real time. This is what we propose to do about it.
+                    </div>
+                    <div class="right">
+                        Signed,<br>
+                        Northstar Medical
+                    </div>
+                </div>
+
+                <div class="hero-cta">
+                    <a href="https://northstarmed.ca/patient/register?launch_booking=1&amp;return_to=%2Fenhanced-diagnostic" class="btn oxide large">
+                        Add your name <span class="arrow">→</span>
+                    </a>
+                    <a href="#manifesto" class="btn ghost">
+                        Read the manifesto
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="case-strip" id="case">
+            <div class="shell">
+                <div class="case-grid">
+                    <div class="case-cell">
+                        <div class="num"><em>2.5</em><span class="unit">M</span></div>
+                        <div class="label-line">Ontarians without a regular family doctor today.</div>
+                        <div class="source">Ontario College of Family Physicians, 2025</div>
+                    </div>
+                    <div class="case-cell">
+                        <div class="num"><em>4.4</em><span class="unit">M</span></div>
+                        <div class="label-line">Projected to be without one by the end of next year.</div>
+                        <div class="source">OCFP forecast</div>
+                    </div>
+                    <div class="case-cell">
+                        <div class="num"><em>18</em><span class="unit">days</span></div>
+                        <div class="label-line">Average wait for a primary-care appointment in Ontario.</div>
+                        <div class="source">CIHI, 2025</div>
+                    </div>
+                    <div class="case-cell">
+                        <div class="num"><em>1</em><span class="unit">in 4</span></div>
+                        <div class="label-line">ER visits in Ontario could have been handled in primary care.</div>
+                        <div class="source">Health Quality Ontario</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="manifesto">
+            <div class="shell">
+                <div class="section-head">
+                    <span class="label oxide">§ The Manifesto</span>
+                    <div>
+                        <h2>What we believe, written down so it can be <em>argued with.</em></h2>
+                        <p class="dek">
+                            Six positions on the question of primary care in
+                            Ontario — written plainly so they can be agreed
+                            with, disagreed with, and held to account.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="articles">
+                    
+                    <article class="article">
+                        <div class="head">
+                            <div class="num">No. I.</div>
+                            <div class="title">On the right itself</div>
+                        </div>
+                        <div class="body">
+                            <h3>Care is a <em>right.</em> A waitlist is a failure.</h3>
+                            <p class="first">
+                                Universal healthcare was not designed to be a
+                                lottery. It was designed so that any Ontarian
+                                with a need could see a clinician with the
+                                expertise to address it. The fact that 2.5 million
+                                Ontarians cannot is not a feature of a strained
+                                system — it is the system failing at the only
+                                thing it was built to do.
+                            </p>
+                            <p>
+                                We do not accept that a 73-year-old in
+                                Sault Ste. Marie should have to drive two hours
+                                for a routine prescription refill. We do not
+                                accept that a young woman with a chest concern
+                                should sit in an ER for six hours because there
+                                is no one else to see her. We do not accept that
+                                "wait for the system to catch up" is a plan.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="article">
+                        <div class="head">
+                            <div class="num">No. II.</div>
+                            <div class="title">On the relationship</div>
+                        </div>
+                        <div class="body">
+                            <h3>A family doctor is the relationship, <em>not the visit.</em></h3>
+                            <p class="first">
+                                What was lost when the family doctor disappeared
+                                from the lives of millions of Ontarians is not
+                                primarily an appointment slot. It is the
+                                clinician who knows your story — what you have
+                                been through, what your father had, what you
+                                tried two summers ago that didn't work — and who
+                                has the patience to do something about it across
+                                time, not just in fifteen-minute increments.
+                            </p>
+                            <p>
+                                A working healthcare system is one where care
+                                follows you between visits, not the other way
+                                around. Anything else is not primary care. It is
+                                triage with extra steps.
+                            </p>
+                            <div class="pullquote">
+                                Anything that resets at every visit is not a
+                                family doctor. It is a transaction with a
+                                stethoscope.
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="article">
+                        <div class="head">
+                            <div class="num">No. III.</div>
+                            <div class="title">On records</div>
+                        </div>
+                        <div class="body">
+                            <h3>Your record <em>belongs to you.</em></h3>
+                            <p class="first">
+                                The most ordinary act of care — having your
+                                clinician look up what happened the last time
+                                you were sick — is, in 2026, somehow a heroic
+                                undertaking. Records live in clinic-specific
+                                portals you cannot access. Faxes are still in
+                                regular use. You are routinely asked to repeat
+                                your story in detail to people who should
+                                already have it.
+                            </p>
+                            <p>
+                                This is not a technical problem. It is a design
+                                choice. We reject it. A patient's record should
+                                follow the patient. It should not be
+                                fragmented across portals, lost between fax
+                                machines, or trapped in a clinic that closed
+                                six years ago.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="article">
+                        <div class="head">
+                            <div class="num">No. IV.</div>
+                            <div class="title">On AI in clinical care</div>
+                        </div>
+                        <div class="body">
+                            <h3>AI is for <em>paperwork.</em> Doctors are for diagnosis.</h3>
+                            <p class="first">
+                                We use AI inside Northstar — to organize a
+                                patient's intake before the visit, to draft
+                                clinical summaries, to surface what's due for
+                                screening. We are explicit that this is what AI
+                                is for: removing administrative friction so the
+                                clinician can spend the visit doing what only a
+                                clinician can do.
+                            </p>
+                            <p>
+                                AI does not diagnose patients on Northstar. AI
+                                does not write the prescription. AI does not
+                                make the call. The CPSO standard is that a
+                                physician reviews and is responsible for every
+                                clinical decision. We treat that as a floor, not
+                                a ceiling.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="article">
+                        <div class="head">
+                            <div class="num">No. V.</div>
+                            <div class="title">On insured care</div>
+                        </div>
+                        <div class="body">
+                            <h3>Medically necessary visits stay <em>OHIP.</em></h3>
+                            <p class="first">
+                                We do not paywall insured care. The Northstar+
+                                membership is for the parts of care that
+                                happen <em>between</em> visits — Stay Ahead
+                                screening, faster result access, choosing a
+                                specific clinician — not for the parts that
+                                were always supposed to be free.
+                            </p>
+                            <p>
+                                A two-tier system inside the clinic itself is
+                                not the answer to the family-doctor crisis. A
+                                better operating model — clinician-led, AI-supported,
+                                connected by design — is.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="article">
+                        <div class="head">
+                            <div class="num">No. VI.</div>
+                            <div class="title">On what comes next</div>
+                        </div>
+                        <div class="body">
+                            <h3>The plan is to <em>build it,</em> not to write about it.</h3>
+                            <p class="first">
+                                A manifesto without a plan is a complaint with
+                                better punctuation. Northstar opens in
+                                Sault Ste. Marie in 2026, with a real practice,
+                                real Ontario-licensed clinicians, and a record
+                                model designed to follow patients across the
+                                province as we open new towns through 2027 and
+                                beyond.
+                            </p>
+                            <p>
+                                We are not going to fix this for everyone in
+                                Ontario in a year. We are going to fix it for
+                                Sault Ste. Marie in a year, then Sudbury, then
+                                Thunder Bay, then North Bay, and then through
+                                the province in the order people most need it.
+                                That is the plan. The rest is execution.
+                            </p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="signed">
+            <div class="shell">
+                <div class="signed-grid">
+                    <div>
+                        <h3>Signed by the people <em>who are building it.</em></h3>
+                        <p>
+                            This letter is not anonymous. It is written by, and
+                            signed in the name of, the team building Northstar
+                            Medical — clinicians, engineers, and operators
+                            building primary care for Ontario, in Ontario.
+                        </p>
+                    </div>
+                    <div class="signed-block">
+                        <div class="above">In the matter of primary care in Ontario,</div>
+                        <div class="name">Northstar Medical, <em>and the undersigned.</em></div>
+                        <div class="roles">Clinicians · Engineers · Operators · Founding team</div>
+                        <div class="seal">
+                            <svg viewBox="0 0 28 28" fill="currentColor" aria-hidden="true">
+                                <path d="M14 4 L16 12 L24 14 L16 16 L14 24 L12 16 L4 14 L12 12 Z"/>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="answer">
+            <div class="shell">
+                <div class="section-head">
+                    <span class="label">§ Our Answer</span>
+                    <div>
+                        <h2>The plan, in <em>town order.</em></h2>
+                        <p class="dek">
+                            Where Northstar opens, in the order communities most
+                            need it. New towns are added as clinicians come
+                            online and waitlists in surrounding communities can
+                            be addressed.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="coverage-list">
+                    <div class="place"><span class="city">Sault Ste. Marie</span><span class="status live">Now</span></div>
+                    <div class="place"><span class="city">Greater Sudbury</span><span class="status">Q3 2026</span></div>
+                    <div class="place"><span class="city">Thunder Bay</span><span class="status">Q4 2026</span></div>
+                    <div class="place"><span class="city">North Bay</span><span class="status">Q4 2026</span></div>
+                    <div class="place"><span class="city">Timmins</span><span class="status">Q4 2026</span></div>
+                    <div class="place"><span class="city">Sarnia</span><span class="status">Q1 2027</span></div>
+                    <div class="place"><span class="city">Windsor</span><span class="status">Q1 2027</span></div>
+                    <div class="place"><span class="city">London</span><span class="status">Q1 2027</span></div>
+                    <div class="place"><span class="city">Kitchener–Waterloo</span><span class="status">Q2 2027</span></div>
+                    <div class="place"><span class="city">Hamilton</span><span class="status">Q2 2027</span></div>
+                    <div class="place"><span class="city">Toronto · GTA</span><span class="status">Q3 2027</span></div>
+                    <div class="place"><span class="city">Ottawa</span><span class="status">Q3 2027</span></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section paper-2" id="membership">
+            <div class="shell">
+                <div class="section-head">
+                    <span class="label">§ Pricing</span>
+                    <div>
+                        <h2>Insured care stays free. <em>Northstar+</em> keeps it connected.</h2>
+                        <p class="dek">
+                            Medically necessary OHIP visits don't depend on the
+                            membership. Northstar+ exists for the parts of care
+                            that happen between visits.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="tiers">
+                    <article class="tier">
+                        <div class="tier-name">No. I · OHIP Care</div>
+                        <h3>Included with valid OHIP</h3>
+                        <div class="price"><span class="amt">$0</span><span class="int">/ included</span></div>
+                        <p class="summary">
+                            Real visits with Ontario-licensed physicians and a
+                            connected care record across encounters.
+                        </p>
+                        <ul>
+                            <li>New Issue and Existing Issue visits</li>
+                            <li>Account access for intake, booking, follow-through</li>
+                            <li>Notification when results arrive</li>
+                            <li>Records connected across visits</li>
+                        </ul>
+                        <a href="https://northstarmed.ca/patient/register?launch_booking=1&amp;return_to=%2Fenhanced-diagnostic" class="btn outline">
+                            Create your account <span class="arrow">→</span>
+                        </a>
+                    </article>
+
+                    <article class="tier featured">
+                        <div class="tier-name">No. II · Northstar+</div>
+                        <h3>The <em>continuity</em> layer</h3>
+                        <div class="price"><span class="amt">$49.95</span><span class="int">/ month</span></div>
+                        <p class="summary">
+                            For people who want their care to stay with them —
+                            between visits, between clinicians, between life
+                            events.
+                        </p>
+                        <ul>
+                            <li>24/7 records access through your account</li>
+                            <li>Faster, direct result access</li>
+                            <li>Stay Ahead screening &amp; prevention</li>
+                            <li>Choose a specific provider and time</li>
+                            <li>Doctor notes included</li>
+                        </ul>
+                        <a href="https://northstarmed.ca/patient/billing/membership" class="btn oxide">
+                            Read about Northstar+ <span class="arrow">→</span>
+                        </a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="faq">
+            <div class="shell">
+                <div class="section-head">
+                    <span class="label">§ Plainly answered</span>
+                    <div>
+                        <h2>Common <em>questions,</em> plainly answered.</h2>
+                        <p class="dek">
+                            The questions Ontarians ask first — answered the way
+                            they were actually asked.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="faq">
+                    
+                    <article class="faq-item">
+                        <div class="q-num">Q.01</div>
+                        <div>
+                            <div class="q-text">Is Northstar OHIP-covered?</div>
+                            <div class="a-text">Northstar is being built for Ontario primary care, but the current demo signup flow does not confirm insured eligibility yet.</div>
+                        </div>
+                    </article>
+                    
+                    <article class="faq-item">
+                        <div class="q-num">Q.02</div>
+                        <div>
+                            <div class="q-text">Do I need Northstar+ to use Northstar?</div>
+                            <div class="a-text">No. Patients can start with New Issue and Existing Issue care without Northstar+. Northstar+ is the more connected ongoing-care layer.</div>
+                        </div>
+                    </article>
+                    
+                    <article class="faq-item">
+                        <div class="q-num">Q.03</div>
+                        <div>
+                            <div class="q-text">Do I need my OHIP card right away?</div>
+                            <div class="a-text">No. For the current demo flow, patients can create an account and explore the platform without OHIP verification at sign-up.</div>
+                        </div>
+                    </article>
+                    
+                    <article class="faq-item">
+                        <div class="q-num">Q.04</div>
+                        <div>
+                            <div class="q-text">What is Northstar+?</div>
+                            <div class="a-text">Northstar+ is the more connected ongoing-care layer of Northstar. At launch it includes 24/7 records access, faster result access, Stay Ahead, more booking control, and included doctor notes.</div>
+                        </div>
+                    </article>
+                    
+                    <article class="faq-item">
+                        <div class="q-num">Q.05</div>
+                        <div>
+                            <div class="q-text">What happens before launch day?</div>
+                            <div class="a-text">Patients will be able to create an account, complete intake, and reserve real opening week appointment times.</div>
+                        </div>
+                    </article>
+                    
+                </div>
+            </div>
+        </section>
+
+        <section class="final-call">
+            <div class="shell-narrow">
+                <span class="label oxide">§ Add Your Name</span>
+                <h2>Ontarians shouldn't have to wait. <em>Don't.</em></h2>
+                <p class="dek">
+                    Reserve an opening-week visit in Sault Ste. Marie, or join
+                    the waitlist for your town. Add your name to the people
+                    saying enough.
+                </p>
+                <div class="actions">
+                    <a href="https://northstarmed.ca/patient/register?launch_booking=1&amp;return_to=%2Fenhanced-diagnostic" class="btn large">
+                        Reserve opening week <span class="arrow">→</span>
+                    </a>
+                    <a href="https://northstarmed.ca/patient/billing/membership" class="btn outline large">
+                        Read about Northstar+
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="colophon">
+        <div class="shell">
+            <div class="colophon-top">
+                <div>
+                    <a href="../" class="brand"><span class="brand-text">Northstar<em>.</em></span></a>
+                    <p class="colophon-summary">
+                        A public undertaking to build the family doctor every
+                        Ontarian is owed. Sault Ste. Marie now, with the
+                        province through 2026 and 2027.
+                    </p>
+                </div>
+                <div class="colophon-col">
+                    <h4>The letter</h4>
+                    <ul>
+                        <li><a href="#case">The case</a></li>
+                        <li><a href="#manifesto">The manifesto</a></li>
+                        <li><a href="#answer">Our answer</a></li>
+                        <li><a href="#membership">Pricing</a></li>
+                    </ul>
+                </div>
+                <div class="colophon-col">
+                    <h4>Account</h4>
+                    <ul>
+                        <li><a href="https://northstarmed.ca/patient/login">Patient sign in</a></li>
+                        <li><a href="https://northstarmed.ca/doctor/login">Provider sign in</a></li>
+                        <li><a href="https://northstarmed.ca/patient/register?launch_booking=1&amp;return_to=%2Fenhanced-diagnostic">Reserve opening week</a></li>
+                    </ul>
+                </div>
+                <div class="colophon-col">
+                    <h4>About</h4>
+                    <ul>
+                        <li><a href="#">Our practice</a></li>
+                        <li><a href="#">For clinicians</a></li>
+                        <li><a href="#">Press</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="colophon-bottom">
+                <span>© 2026 Northstar Medical · Sault Ste. Marie, ON</span>
+                <div class="legal">
+                    <a href="#">Privacy</a>
+                    <a href="#">Terms</a>
+                    <a href="#">PHIPA compliance</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script nonce="static">
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobileMenu');
+            const toggle = document.querySelector('.menu-toggle');
+            const isOpen = menu.classList.toggle('active');
+            document.body.style.overflow = isOpen ? 'hidden' : '';
+            menu.setAttribute('aria-hidden', isOpen ? 'false' : 'true');
+            if (toggle) toggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+        }
+
+        window.addEventListener('keydown', (event) => {
+            if (event.key === 'Escape') {
+                const menu = document.getElementById('mobileMenu');
+                if (menu && menu.classList.contains('active')) toggleMobileMenu();
+            }
+        });
+
+        document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+            anchor.addEventListener('click', (event) => {
+                const href = anchor.getAttribute('href');
+                if (!href || href === '#') return;
+                const target = document.querySelector(href);
+                if (!target) return;
+                event.preventDefault();
+                const headerHeight = document.querySelector('.masthead')?.offsetHeight || 80;
+                const top = target.getBoundingClientRect().top + window.pageYOffset - headerHeight - 8;
+                window.scrollTo({ top, behavior: 'smooth' });
+            });
+        });
+
+    </script>
+</body>
+</html>

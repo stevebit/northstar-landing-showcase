@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Northstar Medical — Care that stays with you.</title>
+    <meta name="description" content="A primary-care relationship that doesn't end at the visit. Real Ontario clinicians, connected records, and care that follows you from this Tuesday to the Tuesday three years from now.">
+
+    <link rel="manifest" href="#">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="Northstar Medical">
+    <meta name="theme-color" content="#7e3a1c">
+    <link rel="apple-touch-icon" href="#">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,300..600;1,8..60,300..600&family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../css/landing-continuity.css?v=1">
+    <link rel="stylesheet" href="../css/mobile-ios.css">
+
+</head>
+<body>
+    
+<style nonce="static">
+    .showcase-bar {
+        background: #0a0a0a;
+        color: #fff;
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+        font-size: 13px;
+        line-height: 1.3;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+        position: relative;
+        z-index: 200;
+    }
+    .showcase-bar-inner {
+        max-width: 1320px;
+        margin: 0 auto;
+        padding: 12px 24px;
+        display: flex;
+        align-items: center;
+        gap: 18px;
+        flex-wrap: wrap;
+    }
+    .showcase-bar a.back {
+        color: rgba(255, 255, 255, 0.85);
+        text-decoration: none;
+        font-weight: 500;
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        padding: 6px 10px;
+        border-radius: 6px;
+        transition: background 160ms ease, color 160ms ease;
+    }
+    .showcase-bar a.back:hover { background: rgba(255, 255, 255, 0.1); color: #fff; }
+    .showcase-bar .meta {
+        display: inline-flex; align-items: baseline; gap: 10px;
+        color: rgba(255, 255, 255, 0.65);
+        flex: 1 1 auto;
+        min-width: 0;
+    }
+    .showcase-bar .meta .nm {
+        color: #fff; font-weight: 600; font-size: 14px;
+    }
+    .showcase-bar .meta .tg {
+        color: rgba(255, 255, 255, 0.6); font-style: italic;
+        white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+    }
+    .showcase-bar .swatch {
+        display: inline-block; width: 12px; height: 12px;
+        border-radius: 50%;
+        margin-right: 4px;
+        vertical-align: middle;
+        border: 1px solid rgba(255, 255, 255, 0.25);
+    }
+    .showcase-bar .vote {
+        display: inline-flex; align-items: center; gap: 8px;
+    }
+    .showcase-bar .vote .count {
+        font-variant-numeric: tabular-nums;
+        font-weight: 600;
+        background: rgba(255, 255, 255, 0.1);
+        color: #fff;
+        padding: 4px 10px; border-radius: 999px;
+        font-size: 12px;
+    }
+    .showcase-bar button.vote-btn {
+        appearance: none; border: 0;
+        background: #fff; color: #0a0a0a;
+        font: inherit; font-weight: 600;
+        padding: 7px 14px; border-radius: 999px;
+        cursor: pointer;
+        transition: background 160ms ease, color 160ms ease, opacity 160ms ease;
+    }
+    .showcase-bar button.vote-btn:hover { background: #d4dccd; }
+    .showcase-bar button.vote-btn.voted {
+        background: rgba(255, 255, 255, 0.12);
+        color: #fff;
+        cursor: default;
+    }
+    .showcase-bar button.vote-btn:disabled { opacity: 0.6; cursor: progress; }
+    .showcase-bar .toast {
+        margin-left: 6px; font-size: 12px;
+        color: rgba(255, 255, 255, 0.85);
+        opacity: 0; transition: opacity 200ms ease;
+    }
+    .showcase-bar .toast.show { opacity: 1; }
+    @media (max-width: 720px) {
+        .showcase-bar-inner { padding: 10px 14px; gap: 10px; }
+        .showcase-bar .meta .tg { display: none; }
+    }
+</style>
+
+<div class="showcase-bar" role="region" aria-label="Northstar landing showcase">
+    <div class="showcase-bar-inner">
+        <a class="back" href="../" aria-label="Back to all designs">
+            ← All designs
+        </a>
+        <div class="meta">
+            <span class="swatch" style="background: #7e3a1c"></span>
+            <span class="nm">Continuity</span>
+            <span class="tg">Care that stays with you.</span>
+        </div>
+        <div class="vote">
+            <span class="count" data-showcase-count>Cast your vote →</span>
+            <a class="vote-btn" href="REPLACE_WITH_YOUR_GOOGLE_FORM_URL" target="_blank" rel="noopener noreferrer" data-vote-slug="continuity">Vote on the form ↗</a>
+            
+        </div>
+    </div>
+</div>
+
+
+    <a href="#main" class="skip-link">Skip to main content</a>
+
+    <header class="site-header">
+        <div class="shell site-header-inner">
+            <a href="../" class="brand" aria-label="Northstar Medical home">
+                <svg class="brand-mark" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <circle cx="12" cy="12" r="2.4"/>
+                    <circle cx="12" cy="12" r="6.5" fill="none" stroke="currentColor" stroke-width="1.4" opacity="0.5"/>
+                    <circle cx="12" cy="12" r="10.5" fill="none" stroke="currentColor" stroke-width="1.2" opacity="0.25"/>
+                </svg>
+                <span class="brand-text">Northstar<em>.</em></span>
+            </a>
+            <nav class="nav" aria-label="Primary navigation">
+                <a href="#story">A year in care</a>
+                <a href="#worlds">Why continuity</a>
+                <a href="#membership">Pricing</a>
+                <a href="#faq">FAQ</a>
+            </nav>
+            <div class="header-actions">
+                <a href="https://northstarmed.ca/patient/login" class="signin">Sign in</a>
+                <a href="https://northstarmed.ca/patient/register?launch_booking=1&amp;return_to=%2Fenhanced-diagnostic" class="btn clay">Reserve opening week</a>
+            </div>
+            <button class="menu-toggle" type="button" onclick="toggleMobileMenu()" aria-label="Open menu" aria-controls="mobileMenu" aria-expanded="false">≡</button>
+        </div>
+    </header>
+
+    <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+        <div class="mobile-menu-header">
+            <a href="../" class="brand"><span class="brand-text">Northstar<em>.</em></span></a>
+            <button class="mobile-menu-close" type="button" onclick="toggleMobileMenu()" aria-label="Close menu">×</button>
+        </div>
+        <div class="mobile-menu-links">
+            <a href="#story" onclick="toggleMobileMenu()">A year in care</a>
+            <a href="#worlds" onclick="toggleMobileMenu()">Why continuity</a>
+            <a href="#membership" onclick="toggleMobileMenu()">Pricing</a>
+            <a href="#faq" onclick="toggleMobileMenu()">FAQ</a>
+        </div>
+        <div class="mobile-menu-actions">
+            <a href="https://northstarmed.ca/patient/login" class="btn outline large">Sign in</a>
+            <a href="https://northstarmed.ca/patient/register?launch_booking=1&amp;return_to=%2Fenhanced-diagnostic" class="btn clay large">Reserve opening week</a>
+        </div>
+    </div>
+
+    <main id="main">
+
+        <section class="hero">
+            <div class="shell">
+                <div class="hero-prelude">
+                    <span class="label clay">A year in primary care · Maria S., 34</span>
+                    <span class="strap-meta">From a Tuesday morning to the following spring · Sault Ste. Marie</span>
+                </div>
+
+                <div class="hero-grid">
+                    <h1 class="hero-headline">
+                        Care that <em>stays with you</em>
+                        <span class="small">— from this Tuesday to the Tuesday three years from now.</span>
+                    </h1>
+
+                    <aside class="hero-aside">
+                        <p class="dek">
+                            Most telehealth ends when the call ends. Northstar is
+                            built around what happens between visits — refills,
+                            results, follow-ups, the next concern, and the one
+                            after that.
+                        </p>
+                        <div class="hero-cta">
+                            <a href="https://northstarmed.ca/patient/register?launch_booking=1&amp;return_to=%2Fenhanced-diagnostic" class="btn clay large">
+                                Reserve opening week <span class="arrow">→</span>
+                            </a>
+                            <a href="https://northstarmed.ca/patient/billing/membership" class="btn ghost">
+                                Read about Northstar+
+                            </a>
+                        </div>
+                        <div class="hero-meta">
+                            <span class="dot"></span> Sault Ste. Marie · Now
+                            <span class="dot"></span> Greater Sudbury · 2026
+                            <span class="dot"></span> Toronto · 2027
+                        </div>
+                    </aside>
+                </div>
+            </div>
+        </section>
+
+        <section class="timeline" id="story">
+            <div class="shell">
+                <div class="timeline-intro">
+                    <span class="label clay">§ One patient · One year · One record</span>
+                    <h2>What <em>continuous care</em> actually looks like.</h2>
+                    <p class="dek">
+                        Maria's first year on Northstar — captured the way it
+                        actually unfolds, not the way a telehealth ad pretends it does.
+                    </p>
+                </div>
+
+                <div class="timeline-track">
+
+                    <div class="tl-divider">Day 1 — A Tuesday morning</div>
+
+                    <article class="tl-entry major">
+                        <span class="timestamp">07:30 AM · Tue Apr 14</span>
+                        <h3>Maria opens Northstar instead of calling around.</h3>
+                        <p>
+                            Chest tightness on a deep breath, since Sunday. She
+                            picks <em>New Issue</em>. The intake adapts to what
+                            she says — onset, character, what makes it worse —
+                            and lands a one-page clinical brief in a clinician's
+                            chart by 8:42 AM.
+                        </p>
+                        <div class="tl-card">
+                            <div class="row"><span class="k">Path</span><span class="v">New Issue</span></div>
+                            <div class="row"><span class="k">Concern</span><span class="v">Pleuritic chest pain · 3 days</span></div>
+                            <div class="row"><span class="k">Status</span><span class="v tag clay">Reviewed</span></div>
+                        </div>
+                    </article>
+
+                    <article class="tl-entry">
+                        <span class="timestamp">11:00 AM · Tue Apr 14</span>
+                        <h3>The visit takes <em>twelve minutes</em>.</h3>
+                        <p>
+                            Dr. Chen joins the video already knowing the picture.
+                            The conversation skips the "from the top". It ends
+                            with a chest X-ray requisition, a refill of
+                            atorvastatin, and a two-week follow-up booked into
+                            the chart automatically.
+                        </p>
+                        <blockquote>
+                            The visit didn't start at "from the top." It started at
+                            "I've read your story. Let's talk about it."
+                        </blockquote>
+                    </article>
+
+                    <article class="tl-entry">
+                        <span class="timestamp">11:14 AM · Tue Apr 14</span>
+                        <h3>Three things, one record.</h3>
+                        <p>
+                            The prescription is at her pharmacy by 11:14 AM. The
+                            chest X-ray requisition is at the imaging clinic by
+                            11:18 AM. The follow-up is on her calendar before
+                            lunch. Nothing to chase, no faxes, no lost paper.
+                        </p>
+                        <div class="tl-card">
+                            <div class="row"><span class="k">Rx</span><span class="v">Atorvastatin 20 mg · sent</span></div>
+                            <div class="row"><span class="k">Imaging</span><span class="v">Chest X-ray req · sent</span></div>
+                            <div class="row"><span class="k">Follow-up</span><span class="v">Tue Apr 28 · 11:30 AM</span></div>
+                        </div>
+                    </article>
+
+                    <div class="tl-divider">Day 2 — That afternoon</div>
+
+                    <article class="tl-entry">
+                        <span class="timestamp">04:42 PM · Wed Apr 15</span>
+                        <h3>The X-ray result comes back. Northstar tells her so.</h3>
+                        <p>
+                            Normal. Attached to the same encounter, with the
+                            radiologist's note in plain English alongside the
+                            clinical wording. Dr. Chen sees it before Maria does
+                            and adds a short message: <em>looks clear; let's stay
+                            on the two-week plan</em>.
+                        </p>
+                        <div class="tl-card">
+                            <div class="row"><span class="k">Result</span><span class="v">Chest X-ray · normal</span></div>
+                            <div class="row"><span class="k">Reviewed</span><span class="v">Dr. S. Chen · 04:38 PM</span></div>
+                            <div class="row"><span class="k">Status</span><span class="v tag">Patient notified</span></div>
+                        </div>
+                    </article>
+
+                    <div class="tl-divider">Two weeks — Follow-up</div>
+
+                    <article class="tl-entry major">
+                        <span class="timestamp">11:30 AM · Tue Apr 28</span>
+                        <h3>The follow-up <em>already knows</em> what happened.</h3>
+                        <p>
+                            Same clinician, same chart, same record. The
+                            conversation picks up where it left off — symptoms
+                            improved, no new concerns, switch from "see if this
+                            settles" to "let's plan the routine bloodwork that
+                            was due anyway."
+                        </p>
+                    </article>
+
+                    <div class="tl-divider">Three months — Routine care</div>
+
+                    <article class="tl-entry">
+                        <span class="timestamp">Sat Aug 09</span>
+                        <h3>A refill that doesn't require <em>re-explaining herself</em>.</h3>
+                        <p>
+                            The atorvastatin runs low. Maria taps refill. Dr. Chen
+                            sees the request alongside the recent labs and the
+                            visit history, approves it in fifteen seconds, and
+                            sends it to her pharmacy. No new visit. No portal
+                            login she forgot.
+                        </p>
+                        <div class="tl-card">
+                            <div class="row"><span class="k">Refill</span><span class="v">Atorvastatin 20 mg</span></div>
+                            <div class="row"><span class="k">Approved</span><span class="v">Dr. S. Chen · 22 sec</span></div>
+                            <div class="row"><span class="k">Status</span><span class="v tag">At pharmacy</span></div>
+                        </div>
+                    </article>
+
+                    <article class="tl-entry">
+                        <span class="timestamp">Wed Sep 10</span>
+                        <h3>A secure message instead of a clinic visit.</h3>
+                        <p>
+                            A travel-vaccine question. Maria messages, not calls.
+                            Dr. Chen replies in the morning with a clear plan
+                            and a requisition for the one shot she actually
+                            needs. The whole exchange takes under ninety
+                            seconds of clinician time, and stays in the chart
+                            forever.
+                        </p>
+                    </article>
+
+                    <div class="tl-divider">Six months — Stay Ahead</div>
+
+                    <article class="tl-entry">
+                        <span class="timestamp">Mon Oct 06</span>
+                        <h3>The screening she would have skipped, scheduled.</h3>
+                        <p>
+                            Northstar+'s Stay Ahead nudge. A cervical screen due
+                            this year, and a routine cardiovascular check given
+                            her family history. Booked at a clinic that takes
+                            our requisitions, results back inside the same record.
+                        </p>
+                    </article>
+
+                    <div class="tl-divider">One year — The relationship</div>
+
+                    <article class="tl-entry major">
+                        <span class="timestamp">Tue Apr 14 · the next year</span>
+                        <h3>A record that <em>knows her,</em> a clinician who remembers.</h3>
+                        <p>
+                            A year on, when the next concern comes up, the visit
+                            doesn't start at "from the top." It starts where the
+                            last one left off. That's the part most telehealth
+                            doesn't deliver. That's the part Northstar is built
+                            around.
+                        </p>
+                        <blockquote>
+                            I've been on Northstar for a year. The first time
+                            since I left my old GP that I felt like care was
+                            actually following me — not the other way around.
+                        </blockquote>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section clay-bg" id="worlds">
+            <div class="shell">
+                <div class="timeline-intro">
+                    <span class="label clay">§ Two ways to do the same year</span>
+                    <h2>What <em>changes</em> when care actually stays with you.</h2>
+                    <p class="dek">
+                        The same patient, the same year, on two different systems.
+                        The difference is what happens between visits.
+                    </p>
+                </div>
+
+                <div class="two-worlds">
+                    <div class="world before">
+                        <span class="label">Without continuity</span>
+                        <h3>Care that <em>resets</em> every visit.</h3>
+                        <ul>
+                            <li>You re-explain your story to whoever picks up the call.</li>
+                            <li>Records are scattered across portals you forgot existed.</li>
+                            <li>Refills require a new appointment.</li>
+                            <li>Results come back to a clinic you don't go to anymore.</li>
+                            <li>Follow-up is "we'll be in touch" — and then you're not.</li>
+                            <li>Screening slips because nobody's tracking it for you.</li>
+                        </ul>
+                    </div>
+                    <div class="world after">
+                        <span class="label clay">With Northstar</span>
+                        <h3>Care that <em>remembers,</em> visit to visit.</h3>
+                        <ul>
+                            <li>Your story travels with you. The visit starts prepared.</li>
+                            <li>One connected record across visits, results, and messages.</li>
+                            <li>Refills handled in seconds, not appointments.</li>
+                            <li>Results land in the same record, with plain-English context.</li>
+                            <li>Follow-up booked in the chart automatically.</li>
+                            <li>Stay Ahead surfaces what's due, before it's late.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="membership">
+            <div class="shell">
+                <div class="timeline-intro">
+                    <span class="label clay">§ Pricing</span>
+                    <h2>Insured care stays free.<br><em>Northstar+</em> keeps it connected.</h2>
+                    <p class="dek">
+                        Medically necessary OHIP visits do not depend on the
+                        membership. Northstar+ exists for the parts of care that
+                        happen between visits.
+                    </p>
+                </div>
+
+                <div class="tiers">
+                    <article class="tier">
+                        <div class="tier-name">No. 01 · OHIP Care</div>
+                        <h3>Included with valid OHIP</h3>
+                        <div class="tier-price">
+                            <span class="amount">$0</span>
+                            <span class="interval">/ included</span>
+                        </div>
+                        <p class="tier-summary">
+                            Real visits with Ontario-licensed physicians and a
+                            connected care record across encounters.
+                        </p>
+                        <ul>
+                            <li>New Issue and Existing Issue care</li>
+                            <li>Account access for intake, booking, and follow-through</li>
+                            <li>Notification when results arrive</li>
+                            <li>Records connected across visits</li>
+                        </ul>
+                        <a href="https://northstarmed.ca/patient/register?launch_booking=1&amp;return_to=%2Fenhanced-diagnostic" class="btn outline tier-cta">
+                            Create your account <span class="arrow">→</span>
+                        </a>
+                    </article>
+
+                    <article class="tier featured">
+                        <div class="tier-name">No. 02 · Northstar+</div>
+                        <h3>The <em>continuity</em> layer</h3>
+                        <div class="tier-price">
+                            <span class="amount">$49.95</span>
+                            <span class="interval">/ month</span>
+                        </div>
+                        <p class="tier-summary">
+                            For people who want care to stay with them — between
+                            visits, between clinicians, between life events.
+                        </p>
+                        <ul>
+                            <li>24/7 records access through your account</li>
+                            <li>Faster, direct result access</li>
+                            <li>Stay Ahead screening &amp; prevention</li>
+                            <li>Choose a specific provider and time</li>
+                            <li>Doctor notes included</li>
+                        </ul>
+                        <a href="https://northstarmed.ca/patient/billing/membership" class="btn clay tier-cta">
+                            Read about Northstar+ <span class="arrow">→</span>
+                        </a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section cream" id="faq">
+            <div class="shell">
+                <div class="timeline-intro">
+                    <span class="label clay">§ Plainly answered</span>
+                    <h2>Common <em>questions,</em> plainly answered.</h2>
+                    <p class="dek">
+                        The questions Ontarians ask first when they hear about
+                        Northstar — answered the way they were actually asked.
+                    </p>
+                </div>
+
+                <div class="faq">
+                    
+                    <article class="faq-item">
+                        <div class="q-num">Q. 01</div>
+                        <div class="q-body">
+                            <div class="q-text">Is Northstar OHIP-covered?</div>
+                            <div class="a-text">Northstar is being built for Ontario primary care, but the current demo signup flow does not confirm insured eligibility yet.</div>
+                        </div>
+                    </article>
+                    
+                    <article class="faq-item">
+                        <div class="q-num">Q. 02</div>
+                        <div class="q-body">
+                            <div class="q-text">Do I need Northstar+ to use Northstar?</div>
+                            <div class="a-text">No. Patients can start with New Issue and Existing Issue care without Northstar+. Northstar+ is the more connected ongoing-care layer.</div>
+                        </div>
+                    </article>
+                    
+                    <article class="faq-item">
+                        <div class="q-num">Q. 03</div>
+                        <div class="q-body">
+                            <div class="q-text">Do I need my OHIP card right away?</div>
+                            <div class="a-text">No. For the current demo flow, patients can create an account and explore the platform without OHIP verification at sign-up.</div>
+                        </div>
+                    </article>
+                    
+                    <article class="faq-item">
+                        <div class="q-num">Q. 04</div>
+                        <div class="q-body">
+                            <div class="q-text">What is Northstar+?</div>
+                            <div class="a-text">Northstar+ is the more connected ongoing-care layer of Northstar. At launch it includes 24/7 records access, faster result access, Stay Ahead, more booking control, and included doctor notes.</div>
+                        </div>
+                    </article>
+                    
+                    <article class="faq-item">
+                        <div class="q-num">Q. 05</div>
+                        <div class="q-body">
+                            <div class="q-text">What happens before launch day?</div>
+                            <div class="a-text">Patients will be able to create an account, complete intake, and reserve real opening week appointment times.</div>
+                        </div>
+                    </article>
+                    
+                </div>
+            </div>
+        </section>
+
+        <section class="signoff">
+            <div class="shell-narrow">
+                <span class="label">§ Begin your year</span>
+                <h2>Start with a Tuesday morning. <em>Stay</em> for the year.</h2>
+                <p class="dek">
+                    Reserve an opening-week visit in Sault Ste. Marie, or join the
+                    waitlist for your town. Bring a real family doctor back into
+                    your morning — and into the year that follows.
+                </p>
+                <div class="actions">
+                    <a href="https://northstarmed.ca/patient/register?launch_booking=1&amp;return_to=%2Fenhanced-diagnostic" class="btn clay large">
+                        Reserve opening week <span class="arrow">→</span>
+                    </a>
+                    <a href="https://northstarmed.ca/patient/billing/membership" class="btn outline large">
+                        Read about Northstar+
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="colophon">
+        <div class="shell">
+            <div class="colophon-top">
+                <div>
+                    <a href="../" class="brand"><span class="brand-text">Northstar<em>.</em></span></a>
+                    <p class="colophon-summary">
+                        A primary care relationship that stays with you. Real
+                        Ontario clinicians, connected records, and care that
+                        follows you from this Tuesday to the year that comes
+                        after it.
+                    </p>
+                </div>
+                <div class="colophon-col">
+                    <h4>The practice</h4>
+                    <ul>
+                        <li><a href="#story">A year in care</a></li>
+                        <li><a href="#worlds">Why continuity</a></li>
+                        <li><a href="#membership">Pricing</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="colophon-col">
+                    <h4>Account</h4>
+                    <ul>
+                        <li><a href="https://northstarmed.ca/patient/login">Patient sign in</a></li>
+                        <li><a href="https://northstarmed.ca/doctor/login">Provider sign in</a></li>
+                        <li><a href="https://northstarmed.ca/patient/register?launch_booking=1&amp;return_to=%2Fenhanced-diagnostic">Reserve opening week</a></li>
+                    </ul>
+                </div>
+                <div class="colophon-col">
+                    <h4>About</h4>
+                    <ul>
+                        <li><a href="#">Our practice</a></li>
+                        <li><a href="#">For clinicians</a></li>
+                        <li><a href="#">Press</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="colophon-bottom">
+                <span>© 2026 Northstar Medical · Ontario primary care</span>
+                <div class="legal">
+                    <a href="#">Privacy</a>
+                    <a href="#">Terms</a>
+                    <a href="#">PHIPA compliance</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script nonce="static">
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobileMenu');
+            const toggle = document.querySelector('.menu-toggle');
+            const isOpen = menu.classList.toggle('active');
+            document.body.style.overflow = isOpen ? 'hidden' : '';
+            menu.setAttribute('aria-hidden', isOpen ? 'false' : 'true');
+            if (toggle) toggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+        }
+
+        window.addEventListener('keydown', (event) => {
+            if (event.key === 'Escape') {
+                const menu = document.getElementById('mobileMenu');
+                if (menu && menu.classList.contains('active')) toggleMobileMenu();
+            }
+        });
+
+        document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+            anchor.addEventListener('click', (event) => {
+                const href = anchor.getAttribute('href');
+                if (!href || href === '#') return;
+                const target = document.querySelector(href);
+                if (!target) return;
+                event.preventDefault();
+                const headerHeight = document.querySelector('.site-header')?.offsetHeight || 100;
+                const top = target.getBoundingClientRect().top + window.pageYOffset - headerHeight - 8;
+                window.scrollTo({ top, behavior: 'smooth' });
+            });
+        });
+
+    </script>
+</body>
+</html>

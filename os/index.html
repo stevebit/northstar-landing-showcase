@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Northstar Medical — The operating system for personal health.</title>
+    <meta name="description" content="Northstar isn't a telehealth app. It's the operating system for your health — visits, records, prescriptions, imaging, messaging, and screening, in one connected platform built on FHIR R4.">
+
+    <link rel="manifest" href="#">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="Northstar Medical">
+    <meta name="theme-color" content="#0a0a14">
+    <link rel="apple-touch-icon" href="#">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../css/landing-os.css?v=1">
+    <link rel="stylesheet" href="../css/mobile-ios.css">
+
+</head>
+<body>
+    
+<style nonce="static">
+    .showcase-bar {
+        background: #0a0a0a;
+        color: #fff;
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+        font-size: 13px;
+        line-height: 1.3;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+        position: relative;
+        z-index: 200;
+    }
+    .showcase-bar-inner {
+        max-width: 1320px;
+        margin: 0 auto;
+        padding: 12px 24px;
+        display: flex;
+        align-items: center;
+        gap: 18px;
+        flex-wrap: wrap;
+    }
+    .showcase-bar a.back {
+        color: rgba(255, 255, 255, 0.85);
+        text-decoration: none;
+        font-weight: 500;
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        padding: 6px 10px;
+        border-radius: 6px;
+        transition: background 160ms ease, color 160ms ease;
+    }
+    .showcase-bar a.back:hover { background: rgba(255, 255, 255, 0.1); color: #fff; }
+    .showcase-bar .meta {
+        display: inline-flex; align-items: baseline; gap: 10px;
+        color: rgba(255, 255, 255, 0.65);
+        flex: 1 1 auto;
+        min-width: 0;
+    }
+    .showcase-bar .meta .nm {
+        color: #fff; font-weight: 600; font-size: 14px;
+    }
+    .showcase-bar .meta .tg {
+        color: rgba(255, 255, 255, 0.6); font-style: italic;
+        white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+    }
+    .showcase-bar .swatch {
+        display: inline-block; width: 12px; height: 12px;
+        border-radius: 50%;
+        margin-right: 4px;
+        vertical-align: middle;
+        border: 1px solid rgba(255, 255, 255, 0.25);
+    }
+    .showcase-bar .vote {
+        display: inline-flex; align-items: center; gap: 8px;
+    }
+    .showcase-bar .vote .count {
+        font-variant-numeric: tabular-nums;
+        font-weight: 600;
+        background: rgba(255, 255, 255, 0.1);
+        color: #fff;
+        padding: 4px 10px; border-radius: 999px;
+        font-size: 12px;
+    }
+    .showcase-bar button.vote-btn {
+        appearance: none; border: 0;
+        background: #fff; color: #0a0a0a;
+        font: inherit; font-weight: 600;
+        padding: 7px 14px; border-radius: 999px;
+        cursor: pointer;
+        transition: background 160ms ease, color 160ms ease, opacity 160ms ease;
+    }
+    .showcase-bar button.vote-btn:hover { background: #d4dccd; }
+    .showcase-bar button.vote-btn.voted {
+        background: rgba(255, 255, 255, 0.12);
+        color: #fff;
+        cursor: default;
+    }
+    .showcase-bar button.vote-btn:disabled { opacity: 0.6; cursor: progress; }
+    .showcase-bar .toast {
+        margin-left: 6px; font-size: 12px;
+        color: rgba(255, 255, 255, 0.85);
+        opacity: 0; transition: opacity 200ms ease;
+    }
+    .showcase-bar .toast.show { opacity: 1; }
+    @media (max-width: 720px) {
+        .showcase-bar-inner { padding: 10px 14px; gap: 10px; }
+        .showcase-bar .meta .tg { display: none; }
+    }
+</style>
+
+<div class="showcase-bar" role="region" aria-label="Northstar landing showcase">
+    <div class="showcase-bar-inner">
+        <a class="back" href="../" aria-label="Back to all designs">
+            ← All designs
+        </a>
+        <div class="meta">
+            <span class="swatch" style="background: #5b3eff"></span>
+            <span class="nm">Operating System</span>
+            <span class="tg">The OS for personal health.</span>
+        </div>
+        <div class="vote">
+            <span class="count" data-showcase-count>Cast your vote →</span>
+            <a class="vote-btn" href="REPLACE_WITH_YOUR_GOOGLE_FORM_URL" target="_blank" rel="noopener noreferrer" data-vote-slug="os">Vote on the form ↗</a>
+            
+        </div>
+    </div>
+</div>
+
+
+    <a href="#main" class="skip-link">Skip to main content</a>
+
+    <header class="site-header">
+        <div class="shell site-header-inner">
+            <a href="../" class="brand" aria-label="Northstar Medical home">
+                <span class="brand-mark">N</span>
+                <span class="brand-text">Northstar</span>
+            </a>
+            <nav class="nav" aria-label="Primary navigation">
+                <a href="#os">Platform</a>
+                <a href="#surfaces">Surfaces</a>
+                <a href="#builton">Built on</a>
+                <a href="#compare">Why Northstar</a>
+                <a href="#membership">Pricing</a>
+            </nav>
+            <div class="header-actions">
+                <a href="https://northstarmed.ca/patient/login" class="signin">Sign in</a>
+                <a href="https://northstarmed.ca/patient/register?launch_booking=1&amp;return_to=%2Fenhanced-diagnostic" class="btn signal">
+                    Reserve opening week <span class="arrow">→</span>
+                </a>
+            </div>
+            <button class="menu-toggle" type="button" onclick="toggleMobileMenu()" aria-label="Open menu" aria-controls="mobileMenu" aria-expanded="false">≡</button>
+        </div>
+    </header>
+
+    <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+        <div class="mobile-menu-header">
+            <a href="../" class="brand"><span class="brand-mark">N</span><span class="brand-text">Northstar</span></a>
+            <button class="mobile-menu-close" type="button" onclick="toggleMobileMenu()" aria-label="Close menu">×</button>
+        </div>
+        <div class="mobile-menu-links">
+            <a href="#os" onclick="toggleMobileMenu()">Platform</a>
+            <a href="#surfaces" onclick="toggleMobileMenu()">Surfaces</a>
+            <a href="#builton" onclick="toggleMobileMenu()">Built on</a>
+            <a href="#compare" onclick="toggleMobileMenu()">Why Northstar</a>
+            <a href="#membership" onclick="toggleMobileMenu()">Pricing</a>
+        </div>
+        <div class="mobile-menu-actions">
+            <a href="https://northstarmed.ca/patient/login" class="btn outline large">Sign in</a>
+            <a href="https://northstarmed.ca/patient/register?launch_booking=1&amp;return_to=%2Fenhanced-diagnostic" class="btn signal large">Reserve opening week</a>
+        </div>
+    </div>
+
+    <main id="main">
+
+        <section class="hero" id="os">
+            <div class="shell-narrow">
+                <span class="eyebrow">
+                    <span class="dot"></span>
+                    Northstar v1.0 · Now opening in Sault Ste. Marie
+                </span>
+                <h1 class="h1">
+                    The operating system<br>
+                    for <span class="text-grad">personal health.</span>
+                </h1>
+                <p class="dek">
+                    Most healthcare apps are a single feature wearing a shirt. Northstar
+                    is the platform underneath — visits, records, prescriptions,
+                    imaging, messaging, and screening, wired into one
+                    connected system.
+                </p>
+                <div class="hero-cta">
+                    <a href="https://northstarmed.ca/patient/register?launch_booking=1&amp;return_to=%2Fenhanced-diagnostic" class="btn signal large">
+                        Reserve opening week <span class="arrow">→</span>
+                    </a>
+                    <a href="https://northstarmed.ca/patient/billing/membership" class="btn outline large">
+                        Read about Northstar+
+                    </a>
+                </div>
+                <div class="hero-meta">
+                    <span class="m">FHIR R4 record model</span>
+                    <span class="m">End-to-end encrypted</span>
+                    <span class="m">CPSO virtual care</span>
+                    <span class="m">Realtime sync</span>
+                </div>
+            </div>
+
+            <div class="shell os-diagram-wrap">
+                <div class="os-diagram">
+                    <div class="core">
+                        <div class="label">Northstar core</div>
+                        <div class="name">FHIR R4 record</div>
+                        <div class="stack">
+                            <span>17 resources</span><span>·</span><span>65 tables</span>
+                        </div>
+                    </div>
+
+                    <div class="os-grid">
+                        <div class="os-card">
+                            <div class="icon">01</div>
+                            <div class="nm">Visits</div>
+                            <div class="desc">Video, phone, walk-in queue</div>
+                        </div>
+                        <div class="os-card">
+                            <div class="icon">02</div>
+                            <div class="nm">Messages</div>
+                            <div class="desc">Threaded, encrypted, anchored</div>
+                        </div>
+                        <div class="os-card">
+                            <div class="icon">03</div>
+                            <div class="nm">Prescriptions</div>
+                            <div class="desc">DIN-validated, sent direct</div>
+                        </div>
+                        <div class="os-card">
+                            <div class="icon">04</div>
+                            <div class="nm">Records</div>
+                            <div class="desc">Single connected chart</div>
+                        </div>
+                        <div class="os-card">
+                            <div class="icon">05</div>
+                            <div class="nm">Imaging</div>
+                            <div class="desc">DICOM viewer, plain-English</div>
+                        </div>
+                        <div class="os-card">
+                            <div class="icon">06</div>
+                            <div class="nm">Stay Ahead</div>
+                            <div class="desc">Screening &amp; prevention</div>
+                        </div>
+                    </div>
+
+                    <div class="footer-row">
+                        <span class="stamp">One platform · One record · Built for Ontario</span>
+                        <span class="meta">Northstar core · v1.0 · 2026</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="trust">
+            <div class="shell">
+                <div class="trust-row">
+                    <span class="item">FHIR R4 records</span>
+                    <span class="item">CPSO virtual care</span>
+                    <span class="item">PHIPA aligned</span>
+                    <span class="item">OHIP friendly</span>
+                    <span class="item">DIN-validated Rx</span>
+                    <span class="item">AES-256 encryption</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="section bg-soft" id="surfaces">
+            <div class="shell">
+                <div class="section-head">
+                    <span class="eyebrow"><span class="dot"></span>Surfaces</span>
+                    <h2 class="h2">Six surfaces, <span class="text-grad">one platform.</span></h2>
+                    <p class="dek">Each surface inside Northstar is a real product, built on the same record. Consistent design, consistent data, consistent experience.</p>
+                </div>
+
+                <div class="surfaces">
+                    <article class="surface-tile">
+                        <div class="head"><span class="num">01 — Visits</span><span class="badge">Live</span></div>
+                        <h3>Video, phone, and walk-in.</h3>
+                        <p>Three modalities, one record. The visit picks up where the last left off — no matter how it happens.</p>
+                        <div class="demo">
+                            <div class="row"><span class="k">Modality</span><span class="v">Video</span></div>
+                            <div class="row"><span class="k">Provider</span><span class="v">Dr. S. Chen</span></div>
+                            <div class="row"><span class="k">Status</span><span class="v ok">Confirmed</span></div>
+                        </div>
+                    </article>
+
+                    <article class="surface-tile">
+                        <div class="head"><span class="num">02 — Messaging</span><span class="badge">Live</span></div>
+                        <h3>Threaded, encrypted, anchored.</h3>
+                        <p>Real conversations between visits, attached to the encounter, end-to-end encrypted.</p>
+                        <div class="demo">
+                            <div class="row"><span class="k">Thread</span><span class="v">ENC-2046</span></div>
+                            <div class="row"><span class="k">Encryption</span><span class="v ok">E2E</span></div>
+                            <div class="row"><span class="k">Sync</span><span class="v">Realtime</span></div>
+                        </div>
+                    </article>
+
+                    <article class="surface-tile">
+                        <div class="head"><span class="num">03 — Prescriptions</span><span class="badge">Live</span></div>
+                        <h3>DIN-validated, delivered direct.</h3>
+                        <p>Issued during the visit and routed to your pharmacy. Refills approved in seconds, not appointments.</p>
+                        <div class="demo">
+                            <div class="row"><span class="k">DIN</span><span class="v">02246952</span></div>
+                            <div class="row"><span class="k">Drug</span><span class="v">Atorvastatin 20 mg</span></div>
+                            <div class="row"><span class="k">Status</span><span class="v ok">At pharmacy</span></div>
+                        </div>
+                    </article>
+
+                    <article class="surface-tile">
+                        <div class="head"><span class="num">04 — Records</span><span class="badge">Live</span></div>
+                        <h3>One chart, every encounter.</h3>
+                        <p>Visits, messages, prescriptions, results, imaging — all anchored to one connected FHIR R4 record.</p>
+                        <div class="demo">
+                            <div class="row"><span class="k">Resources</span><span class="v">17</span></div>
+                            <div class="row"><span class="k">Tables</span><span class="v">65</span></div>
+                            <div class="row"><span class="k">Audit</span><span class="v ok">Logged</span></div>
+                        </div>
+                    </article>
+
+                    <article class="surface-tile">
+                        <div class="head"><span class="num">05 — Imaging</span><span class="badge">Live</span></div>
+                        <h3>DICOM, actually viewable.</h3>
+                        <p>Server-side rendered with proper window/level controls. The same image your radiologist used.</p>
+                        <div class="demo">
+                            <div class="row"><span class="k">Engine</span><span class="v">pydicom</span></div>
+                            <div class="row"><span class="k">Viewer</span><span class="v">Cornerstone.js</span></div>
+                            <div class="row"><span class="k">Storage</span><span class="v ok">Encrypted Blob</span></div>
+                        </div>
+                    </article>
+
+                    <article class="surface-tile">
+                        <div class="head"><span class="num">06 — Stay Ahead</span><span class="badge">N+ only</span></div>
+                        <h3>Screening &amp; prevention.</h3>
+                        <p>What's due, before it's late. Cervical, mammogram, colorectal, cardiovascular — surfaced when they matter.</p>
+                        <div class="demo">
+                            <div class="row"><span class="k">Plan</span><span class="v">Cervical · due Q4</span></div>
+                            <div class="row"><span class="k">Plan</span><span class="v">CV check · due Q1</span></div>
+                            <div class="row"><span class="k">Status</span><span class="v ok">Tracked</span></div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="builton">
+            <div class="shell">
+                <div class="builton">
+                    <div class="builton-text">
+                        <span class="eyebrow"><span class="dot"></span>Built on</span>
+                        <h2 class="h2">Quiet infrastructure. <span class="text-grad">Loud results.</span></h2>
+                        <p class="dek">The reason it works is the part you never see. Northstar runs on a real medical-grade record model, real-time sync, and provincial-grade security — not a layer of marketing duct tape over Twilio.</p>
+                        <a href="#surfaces" class="btn outline large">
+                            See the surfaces <span class="arrow">→</span>
+                        </a>
+                    </div>
+
+                    <div class="builton-list">
+                        <div class="row">
+                            <div class="k">Record model</div>
+                            <div class="v">FHIR R4, 17 resource types<small>fhir_patients · fhir_encounters · fhir_conditions · fhir_medications · fhir_observations · 12 more</small></div>
+                        </div>
+                        <div class="row">
+                            <div class="k">Realtime</div>
+                            <div class="v">WebSocket sync, Redis pub/sub<small>Multi-tab, multi-device, end-to-end encrypted</small></div>
+                        </div>
+                        <div class="row">
+                            <div class="k">Security</div>
+                            <div class="v">AES-256, JWT + JTI revocation<small>OWASP suite, audit logging on every read &amp; write</small></div>
+                        </div>
+                        <div class="row">
+                            <div class="k">Imaging</div>
+                            <div class="v">pydicom + Cornerstone.js<small>Server-side render, magic-byte ingest, encrypted Blob</small></div>
+                        </div>
+                        <div class="row">
+                            <div class="k">Modalities</div>
+                            <div class="v">Zoom Video SDK + Phone + Fax<small>Three consultation surfaces, one record</small></div>
+                        </div>
+                        <div class="row">
+                            <div class="k">Compliance</div>
+                            <div class="v">PHIPA · CPSO · OHIP-friendly<small>Ontario data residency · audit trail · Lock Box supported</small></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section bg-soft" id="compare">
+            <div class="shell">
+                <div class="section-head">
+                    <span class="eyebrow"><span class="dot"></span>Why Northstar</span>
+                    <h2 class="h2">A telehealth app does one thing.<br>An <span class="text-grad">OS</span> does the rest.</h2>
+                    <p class="dek">The difference between booking a video call and getting your healthcare handled.</p>
+                </div>
+
+                <div class="compare">
+                    <div class="compare-side before">
+                        <span class="label">Single-function telehealth app</span>
+                        <h3>One surface. The rest is your problem.</h3>
+                        <ul>
+                            <li>Video call ends → you're back to phone tag for the prescription.</li>
+                            <li>Result lands → you log into a separate portal you forgot existed.</li>
+                            <li>Refills require a new appointment.</li>
+                            <li>Records scattered across providers, faxes, and PDFs.</li>
+                            <li>Screening tracking is "we'll let you know" — and then nobody does.</li>
+                        </ul>
+                    </div>
+                    <div class="compare-side alt">
+                        <span class="label">Northstar OS</span>
+                        <h3>One platform. Everything wired together.</h3>
+                        <ul>
+                            <li>Visit ends → prescription, requisition, follow-up routed automatically.</li>
+                            <li>Result lands → in the same record, with plain-English context.</li>
+                            <li>Refills handled in seconds, not appointments.</li>
+                            <li>One record across visits, messages, results, imaging.</li>
+                            <li>Stay Ahead surfaces what's due, before it's late.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="membership">
+            <div class="shell">
+                <div class="section-head">
+                    <span class="eyebrow"><span class="dot"></span>Pricing</span>
+                    <h2 class="h2">Insured care stays free. <span class="text-grad">Northstar+</span> keeps it connected.</h2>
+                    <p class="dek">Medically necessary OHIP visits don't depend on the membership. Northstar+ is for the parts of care that happen between visits.</p>
+                </div>
+
+                <div class="tiers">
+                    <article class="tier">
+                        <div class="tier-name">OHIP Care <span class="tier-tag">Included</span></div>
+                        <div class="price"><span class="amt">$0</span><span class="int">with valid OHIP</span></div>
+                        <ul>
+                            <li>New Issue and Existing Issue visits</li>
+                            <li>Account access for intake and booking</li>
+                            <li>Notification when results arrive</li>
+                            <li>Records connected across visits</li>
+                        </ul>
+                        <a href="https://northstarmed.ca/patient/register?launch_booking=1&amp;return_to=%2Fenhanced-diagnostic" class="btn outline">
+                            Create your account <span class="arrow">→</span>
+                        </a>
+                    </article>
+
+                    <article class="tier featured">
+                        <div class="tier-name">Northstar+ <span class="tier-tag">Launch membership</span></div>
+                        <div class="price"><span class="amt">$49.95</span><span class="int">/ month</span></div>
+                        <ul>
+                            <li>24/7 records access through your account</li>
+                            <li>Faster, direct result access</li>
+                            <li>Stay Ahead screening &amp; prevention</li>
+                            <li>Choose a specific provider and time</li>
+                            <li>Doctor notes included — no extra charge</li>
+                        </ul>
+                        <a href="https://northstarmed.ca/patient/billing/membership" class="btn">
+                            Read about Northstar+ <span class="arrow">→</span>
+                        </a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section bg-soft" id="faq">
+            <div class="shell">
+                <div class="section-head">
+                    <span class="eyebrow"><span class="dot"></span>FAQ</span>
+                    <h2 class="h2">Plainly answered. <span class="text-grad">No fog.</span></h2>
+                </div>
+                <div class="faq">
+                    
+                    <article class="faq-item">
+                        <div class="q-num">Q.01</div>
+                        <div>
+                            <div class="q-text">Is Northstar OHIP-covered?</div>
+                            <div class="a-text">Northstar is being built for Ontario primary care, but the current demo signup flow does not confirm insured eligibility yet.</div>
+                        </div>
+                    </article>
+                    
+                    <article class="faq-item">
+                        <div class="q-num">Q.02</div>
+                        <div>
+                            <div class="q-text">Do I need Northstar+ to use Northstar?</div>
+                            <div class="a-text">No. Patients can start with New Issue and Existing Issue care without Northstar+. Northstar+ is the more connected ongoing-care layer.</div>
+                        </div>
+                    </article>
+                    
+                    <article class="faq-item">
+                        <div class="q-num">Q.03</div>
+                        <div>
+                            <div class="q-text">Do I need my OHIP card right away?</div>
+                            <div class="a-text">No. For the current demo flow, patients can create an account and explore the platform without OHIP verification at sign-up.</div>
+                        </div>
+                    </article>
+                    
+                    <article class="faq-item">
+                        <div class="q-num">Q.04</div>
+                        <div>
+                            <div class="q-text">What is Northstar+?</div>
+                            <div class="a-text">Northstar+ is the more connected ongoing-care layer of Northstar. At launch it includes 24/7 records access, faster result access, Stay Ahead, more booking control, and included doctor notes.</div>
+                        </div>
+                    </article>
+                    
+                    <article class="faq-item">
+                        <div class="q-num">Q.05</div>
+                        <div>
+                            <div class="q-text">What happens before launch day?</div>
+                            <div class="a-text">Patients will be able to create an account, complete intake, and reserve real opening week appointment times.</div>
+                        </div>
+                    </article>
+                    
+                </div>
+            </div>
+        </section>
+
+        <section class="signoff">
+            <div class="shell-narrow">
+                <span class="eyebrow"><span class="dot"></span>v1.0 · Now</span>
+                <h2>The platform <span class="text-grad">underneath</span><br>your healthcare.</h2>
+                <p class="dek">Reserve an opening-week visit in Sault Ste. Marie or join the waitlist for your town. The OS is real, and it's already running.</p>
+                <div class="actions">
+                    <a href="https://northstarmed.ca/patient/register?launch_booking=1&amp;return_to=%2Fenhanced-diagnostic" class="btn large">
+                        Reserve opening week <span class="arrow">→</span>
+                    </a>
+                    <a href="https://northstarmed.ca/patient/billing/membership" class="btn outline large">
+                        Read about Northstar+
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="colophon">
+        <div class="shell">
+            <div class="colophon-top">
+                <div>
+                    <a href="../" class="brand">
+                        <span class="brand-mark">N</span>
+                        <span class="brand-text">Northstar</span>
+                    </a>
+                    <p class="colophon-summary">
+                        The operating system for personal health. Built on FHIR
+                        R4, end-to-end encrypted, CPSO-licensed. Launching in
+                        Sault Ste. Marie, opening across Ontario through 2027.
+                    </p>
+                </div>
+                <div class="colophon-col">
+                    <h4>Platform</h4>
+                    <ul>
+                        <li><a href="#os">Architecture</a></li>
+                        <li><a href="#surfaces">Surfaces</a></li>
+                        <li><a href="#builton">Built on</a></li>
+                        <li><a href="#compare">Why Northstar</a></li>
+                    </ul>
+                </div>
+                <div class="colophon-col">
+                    <h4>Account</h4>
+                    <ul>
+                        <li><a href="https://northstarmed.ca/patient/login">Patient sign in</a></li>
+                        <li><a href="https://northstarmed.ca/doctor/login">Provider sign in</a></li>
+                        <li><a href="https://northstarmed.ca/patient/register?launch_booking=1&amp;return_to=%2Fenhanced-diagnostic">Reserve opening week</a></li>
+                    </ul>
+                </div>
+                <div class="colophon-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#">About</a></li>
+                        <li><a href="#">For clinicians</a></li>
+                        <li><a href="#">Press</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="colophon-bottom">
+                <span>© 2026 Northstar Medical · v1.0 · Sault Ste. Marie, ON</span>
+                <div class="legal">
+                    <a href="#">Privacy</a>
+                    <a href="#">Terms</a>
+                    <a href="#">PHIPA compliance</a>
+                    <a href="#">Status</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script nonce="static">
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobileMenu');
+            const toggle = document.querySelector('.menu-toggle');
+            const isOpen = menu.classList.toggle('active');
+            document.body.style.overflow = isOpen ? 'hidden' : '';
+            menu.setAttribute('aria-hidden', isOpen ? 'false' : 'true');
+            if (toggle) toggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+        }
+
+        window.addEventListener('keydown', (event) => {
+            if (event.key === 'Escape') {
+                const menu = document.getElementById('mobileMenu');
+                if (menu && menu.classList.contains('active')) toggleMobileMenu();
+            }
+        });
+
+        document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+            anchor.addEventListener('click', (event) => {
+                const href = anchor.getAttribute('href');
+                if (!href || href === '#') return;
+                const target = document.querySelector(href);
+                if (!target) return;
+                event.preventDefault();
+                const headerHeight = document.querySelector('.site-header')?.offsetHeight || 80;
+                const top = target.getBoundingClientRect().top + window.pageYOffset - headerHeight - 8;
+                window.scrollTo({ top, behavior: 'smooth' });
+            });
+        });
+
+    </script>
+</body>
+</html>

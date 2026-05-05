@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Northstar Medical — Landing showcase</title>
+    <meta name="description" content="Side-by-side preview of every Northstar landing-page direction. Vote for your favorite.">
+    <meta name="robots" content="noindex, nofollow">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,300..700;1,6..72,300..700&display=swap" rel="stylesheet">
+
+    <style nonce="static">
+        :root {
+            --paper: #f7f5f0;
+            --paper-2: #ecebe5;
+            --ink: #14110c;
+            --ink-soft: #4f483a;
+            --ink-mute: #80776a;
+            --line: #d8d2c4;
+            --line-strong: #564f40;
+            --accent: #5b6f53;
+            --accent-soft: #d4dccd;
+            --shadow: 0 18px 44px -22px rgba(20, 17, 12, 0.18);
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        body {
+            background: var(--paper);
+            color: var(--ink);
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            font-size: 15.5px;
+            line-height: 1.55;
+            -webkit-font-smoothing: antialiased;
+        }
+        a { color: inherit; text-decoration: none; }
+        a:focus-visible, button:focus-visible {
+            outline: 2px solid var(--accent);
+            outline-offset: 3px;
+            border-radius: 4px;
+        }
+        .skip {
+            position: absolute; top: -56px; left: 12px; z-index: 80;
+            background: var(--ink); color: var(--paper);
+            padding: 10px 14px; font-weight: 600; font-size: 13px;
+            border-radius: 6px;
+            transition: top 160ms ease;
+        }
+        .skip:focus { top: 12px; }
+
+        .shell {
+            width: min(1300px, calc(100vw - 48px));
+            margin: 0 auto;
+        }
+
+        .topbar {
+            border-bottom: 1px solid var(--line);
+            background: rgba(247, 245, 240, 0.94);
+            backdrop-filter: blur(14px) saturate(140%);
+            -webkit-backdrop-filter: blur(14px) saturate(140%);
+            position: sticky; top: 0; z-index: 50;
+        }
+        .topbar-inner {
+            display: flex; align-items: center; justify-content: space-between;
+            padding: 14px 0; gap: 16px;
+        }
+        .brand {
+            display: inline-flex; align-items: baseline; gap: 8px;
+            font-family: 'Newsreader', Georgia, serif;
+            font-size: 22px;
+            color: var(--ink);
+            font-weight: 480;
+            letter-spacing: -0.018em;
+        }
+        .brand .star {
+            display: inline-block; width: 18px; height: 18px;
+            color: var(--accent);
+        }
+        .brand em { font-style: italic; color: var(--accent); }
+        .topbar .actions { display: flex; gap: 8px; align-items: center; }
+        .pill {
+            display: inline-flex; align-items: center; gap: 8px;
+            font-size: 12.5px; font-weight: 600;
+            padding: 6px 12px; border-radius: 999px;
+            background: var(--accent-soft);
+            color: #1f3014;
+            border: 1px solid #b9c8ae;
+        }
+        .pill .dot {
+            width: 7px; height: 7px; border-radius: 50%;
+            background: var(--accent);
+        }
+        .topbar .live {
+            font-family: 'Inter', sans-serif;
+            font-size: 12px; color: var(--ink-mute);
+        }
+
+        main { padding: 56px 0 96px; }
+
+        .hero {
+            display: grid;
+            grid-template-columns: 1.1fr 0.9fr;
+            gap: 56px;
+            align-items: end;
+            padding-bottom: 56px;
+            border-bottom: 1px solid var(--line);
+            margin-bottom: 56px;
+        }
+        .hero-eyebrow {
+            display: inline-flex; align-items: center; gap: 8px;
+            font-size: 11.5px;
+            font-weight: 700;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            color: var(--ink-mute);
+            margin-bottom: 18px;
+        }
+        .hero-eyebrow::before {
+            content: ""; width: 24px; height: 1px; background: var(--ink-mute);
+        }
+        .hero h1 {
+            font-family: 'Newsreader', Georgia, serif;
+            font-weight: 380;
+            font-size: clamp(40px, 5.4vw, 78px);
+            line-height: 1.0;
+            letter-spacing: -0.022em;
+            color: var(--ink);
+            text-wrap: balance;
+            margin-bottom: 22px;
+        }
+        .hero h1 em { font-style: italic; color: var(--accent); font-weight: 380; }
+        .hero p {
+            font-family: 'Newsreader', Georgia, serif;
+            font-style: italic;
+            font-size: clamp(18px, 1.5vw, 22px);
+            line-height: 1.45;
+            color: var(--ink-soft);
+            max-width: 540px;
+        }
+        .hero-stats {
+            display: grid; grid-template-columns: 1fr 1fr; gap: 18px;
+            border-top: 1px solid var(--line);
+            padding-top: 22px;
+        }
+        .hero-stats .stat .v {
+            font-family: 'Newsreader', Georgia, serif;
+            font-size: 38px;
+            line-height: 1;
+            letter-spacing: -0.020em;
+            color: var(--ink);
+        }
+        .hero-stats .stat .l {
+            font-family: 'Inter', sans-serif;
+            font-size: 11.5px;
+            font-weight: 600;
+            letter-spacing: 0.10em;
+            text-transform: uppercase;
+            color: var(--ink-mute);
+            margin-top: 6px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
+            gap: 24px;
+        }
+
+        .card {
+            background: #fff;
+            border: 1px solid var(--line);
+            border-radius: 18px;
+            overflow: hidden;
+            transition: transform 200ms ease, box-shadow 200ms ease;
+            display: flex; flex-direction: column;
+            position: relative;
+        }
+        .card:hover { transform: translateY(-3px); box-shadow: var(--shadow); }
+
+        .card-preview {
+            aspect-ratio: 16 / 10;
+            position: relative;
+            overflow: hidden;
+            border-bottom: 1px solid var(--line);
+        }
+        .card-preview .surface {
+            position: absolute; inset: 0;
+            display: flex; flex-direction: column;
+            padding: 22px;
+            gap: 10px;
+            background: var(--card-paper, #fff);
+            color: var(--card-ink, #14110c);
+        }
+        .card-preview .surface .badge {
+            display: inline-flex; align-items: center; gap: 6px;
+            align-self: flex-start;
+            font-family: 'Inter', sans-serif;
+            font-size: 10.5px; font-weight: 700;
+            letter-spacing: 0.12em; text-transform: uppercase;
+            padding: 4px 9px;
+            border-radius: 999px;
+            background: rgba(20, 17, 12, 0.06);
+            color: var(--card-accent, #5b6f53);
+        }
+        .card-preview .surface .badge .d {
+            width: 6px; height: 6px; border-radius: 50%;
+            background: var(--card-accent, #5b6f53);
+        }
+        .card-preview .surface .head {
+            font-family: 'Newsreader', Georgia, serif;
+            font-style: normal;
+            font-weight: 400;
+            font-size: 28px;
+            line-height: 1.05;
+            letter-spacing: -0.020em;
+            color: var(--card-ink, #14110c);
+            margin-top: 6px;
+            text-wrap: balance;
+        }
+        .card-preview .surface .head em { font-style: italic; color: var(--card-accent, #5b6f53); }
+        .card-preview .surface .sub {
+            font-family: 'Inter', sans-serif;
+            font-size: 12.5px;
+            line-height: 1.45;
+            color: rgba(20, 17, 12, 0.55);
+            max-width: 80%;
+        }
+        .card-preview .surface .swatches {
+            margin-top: auto;
+            display: flex; gap: 6px;
+        }
+        .card-preview .surface .swatches span {
+            width: 22px; height: 22px;
+            border-radius: 999px;
+            border: 1px solid rgba(20, 17, 12, 0.12);
+            display: inline-block;
+        }
+        .card-preview .ribbon {
+            position: absolute; left: 12px; top: 12px;
+            font-family: 'Inter', sans-serif;
+            font-size: 10.5px;
+            font-weight: 700;
+            letter-spacing: 0.10em;
+            text-transform: uppercase;
+            background: rgba(20, 17, 12, 0.85);
+            color: #fff;
+            padding: 5px 10px; border-radius: 999px;
+            display: inline-flex; align-items: center; gap: 6px;
+        }
+
+        .card-body { padding: 22px 22px 24px; flex: 1; display: flex; flex-direction: column; }
+        .card-body .name {
+            font-family: 'Newsreader', Georgia, serif;
+            font-weight: 480;
+            font-size: 22px;
+            letter-spacing: -0.014em;
+            color: var(--ink);
+            margin-bottom: 4px;
+        }
+        .card-body .tagline {
+            font-family: 'Newsreader', Georgia, serif;
+            font-style: italic;
+            font-size: 16px;
+            color: var(--ink-soft);
+            margin-bottom: 12px;
+        }
+        .card-body .desc {
+            font-family: 'Inter', sans-serif;
+            font-size: 13.5px;
+            line-height: 1.55;
+            color: var(--ink-soft);
+            margin-bottom: 14px;
+        }
+        .card-body .typo {
+            font-family: 'Inter', sans-serif;
+            font-size: 11.5px;
+            color: var(--ink-mute);
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            font-weight: 600;
+            margin-bottom: 18px;
+        }
+
+        .card-footer {
+            display: flex; align-items: center; gap: 12px;
+            margin-top: auto;
+            padding-top: 16px;
+            border-top: 1px solid var(--line);
+        }
+        .card-footer .count {
+            font-family: 'Inter', sans-serif;
+            font-variant-numeric: tabular-nums;
+            font-weight: 600;
+            font-size: 13px;
+            color: var(--ink);
+            background: var(--paper-2);
+            padding: 6px 12px; border-radius: 999px;
+        }
+        .card-footer .count em { font-style: normal; color: var(--accent); margin-right: 4px; }
+
+        .btn {
+            display: inline-flex; align-items: center; gap: 8px;
+            padding: 9px 16px;
+            border: 0; cursor: pointer;
+            font: inherit; font-weight: 600;
+            font-size: 13px;
+            border-radius: 999px;
+            transition: background 160ms ease, color 160ms ease, transform 160ms ease;
+        }
+        .btn.dark { background: var(--ink); color: #fff; }
+        .btn.dark:hover { background: var(--accent); }
+        .btn.outline {
+            background: transparent;
+            color: var(--ink);
+            border: 1px solid var(--line-strong);
+            padding: 8px 14px;
+        }
+        .btn.outline:hover { background: var(--ink); color: #fff; border-color: var(--ink); }
+        .btn.voted { background: rgba(20, 17, 12, 0.08); color: var(--ink-mute); cursor: default; }
+        .btn .arrow { display: inline-block; transition: transform 200ms ease; }
+        .btn:hover .arrow { transform: translateX(3px); }
+
+        .footer {
+            margin-top: 80px;
+            padding: 28px 0;
+            border-top: 1px solid var(--line);
+            display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px;
+            font-family: 'Inter', sans-serif;
+            font-size: 12px;
+            color: var(--ink-mute);
+            letter-spacing: 0.04em;
+        }
+
+        @media (max-width: 900px) {
+            .hero { grid-template-columns: 1fr; gap: 32px; }
+            .hero-stats { grid-template-columns: 1fr; }
+            .grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <a href="#designs" class="skip">Skip to designs</a>
+
+    <header class="topbar">
+        <div class="shell topbar-inner">
+            <a href="./" class="brand" aria-label="Northstar home">
+                <svg class="star" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 2 L13.6 9.4 L21 11 L13.6 12.6 L12 20 L10.4 12.6 L3 11 L10.4 9.4 Z"/>
+                </svg>
+                <span>Northstar<em>.</em></span>
+            </a>
+            <div class="actions">
+                <span class="pill"><span class="dot"></span>Internal preview</span>
+                <span class="live" data-showcase-total>Vote on the linked form</span>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="shell">
+            <div class="hero">
+                <div>
+                    <div class="hero-eyebrow">Landing showcase · 8 directions</div>
+                    <h1>Pick the <em>landing direction</em> that should be Northstar's front door.</h1>
+                    <p>
+                        Eight complete designs. Same content, eight totally
+                        different visual languages. Open each one, then vote
+                        for the one that should ship.
+                    </p>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <div class="v" data-showcase-total-stat>0</div>
+                        <div class="l">Votes counted so far</div>
+                    </div>
+                    <div class="stat">
+                        <div class="v">1 vote per design, per browser</div>
+                        <div class="l">Cookie-deduped</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid" id="designs">
+                
+                <article class="card" data-slug="faces">
+                    <a class="card-preview" href="./faces/" aria-label="Open Faces design"
+                       style="--card-paper: #faf6ee; --card-ink: #18140e; --card-accent: #5b6f53;">
+                        <span class="ribbon">Direction · Faces</span>
+                        <div class="surface">
+                            <span class="badge"><span class="d"></span>Northstar landing</span>
+                            <div class="head">Care, in person<em>.</em></div>
+                            <div class="sub">Newsreader · Inter</div>
+                            <div class="swatches">
+                                <span style="background: #5b6f53"></span>
+                                <span style="background: #d4dccd"></span>
+                                <span style="background: #faf6ee"></span>
+                                <span style="background: #18140e"></span>
+                            </div>
+                        </div>
+                    </a>
+                    <div class="card-body">
+                        <div class="name">Faces</div>
+                        <div class="tagline">Care, in person.</div>
+                        <div class="desc">Image-led photographic direction. Real-feeling clinician and patient portraits anchor every section; type stays disciplined and steps out of the way.</div>
+                        <div class="typo">Newsreader · Inter</div>
+                        <div class="card-footer">
+                            <span class="count" data-card-count>
+                                <em data-card-count-num>—</em>vote on forms
+                            </span>
+                            <a href="./faces/" class="btn outline">Open <span class="arrow">→</span></a>
+                            <a class="btn dark" href="REPLACE_WITH_YOUR_GOOGLE_FORM_URL" target="_blank" rel="noopener noreferrer" data-vote-slug="faces">Vote ↗</a>
+                        </div>
+                    </div>
+                </article>
+                
+                <article class="card" data-slug="pulse">
+                    <a class="card-preview" href="./pulse/" aria-label="Open Pulse design"
+                       style="--card-paper: #f4f6f9; --card-ink: #0a1d2c; --card-accent: #0f4c81;">
+                        <span class="ribbon">Direction · Pulse</span>
+                        <div class="surface">
+                            <span class="badge"><span class="d"></span>Northstar landing</span>
+                            <div class="head">Guided care, clinical product feel<em>.</em></div>
+                            <div class="sub">Manrope</div>
+                            <div class="swatches">
+                                <span style="background: #0f4c81"></span>
+                                <span style="background: #dbe9f7"></span>
+                                <span style="background: #f4f6f9"></span>
+                                <span style="background: #0a1d2c"></span>
+                            </div>
+                        </div>
+                    </a>
+                    <div class="card-body">
+                        <div class="name">Pulse</div>
+                        <div class="tagline">Guided care, clinical product feel.</div>
+                        <div class="desc">Calm clinical product feel with Tabler icons and a layered card system. The most product-forward of the early directions.</div>
+                        <div class="typo">Manrope</div>
+                        <div class="card-footer">
+                            <span class="count" data-card-count>
+                                <em data-card-count-num>—</em>vote on forms
+                            </span>
+                            <a href="./pulse/" class="btn outline">Open <span class="arrow">→</span></a>
+                            <a class="btn dark" href="REPLACE_WITH_YOUR_GOOGLE_FORM_URL" target="_blank" rel="noopener noreferrer" data-vote-slug="pulse">Vote ↗</a>
+                        </div>
+                    </div>
+                </article>
+                
+                <article class="card" data-slug="civic">
+                    <a class="card-preview" href="./civic/" aria-label="Open Civic design"
+                       style="--card-paper: #faf7f1; --card-ink: #16161a; --card-accent: #b54a18;">
+                        <span class="ribbon">Direction · Civic</span>
+                        <div class="surface">
+                            <span class="badge"><span class="d"></span>Northstar landing</span>
+                            <div class="head">The Family Doctor for Ontario<em>.</em></div>
+                            <div class="sub">Fraunces · Inter</div>
+                            <div class="swatches">
+                                <span style="background: #b54a18"></span>
+                                <span style="background: #f5d8c8"></span>
+                                <span style="background: #faf7f1"></span>
+                                <span style="background: #16161a"></span>
+                            </div>
+                        </div>
+                    </a>
+                    <div class="card-body">
+                        <div class="name">Civic</div>
+                        <div class="tagline">The Family Doctor for Ontario.</div>
+                        <div class="desc">Op-ed editorial — newsprint paper, oxide accent, real Ontario primary-care data treated as the lead story.</div>
+                        <div class="typo">Fraunces · Inter</div>
+                        <div class="card-footer">
+                            <span class="count" data-card-count>
+                                <em data-card-count-num>—</em>vote on forms
+                            </span>
+                            <a href="./civic/" class="btn outline">Open <span class="arrow">→</span></a>
+                            <a class="btn dark" href="REPLACE_WITH_YOUR_GOOGLE_FORM_URL" target="_blank" rel="noopener noreferrer" data-vote-slug="civic">Vote ↗</a>
+                        </div>
+                    </div>
+                </article>
+                
+                <article class="card" data-slug="continuity">
+                    <a class="card-preview" href="./continuity/" aria-label="Open Continuity design"
+                       style="--card-paper: #f6efdc; --card-ink: #1f1d1a; --card-accent: #7e3a1c;">
+                        <span class="ribbon">Direction · Continuity</span>
+                        <div class="surface">
+                            <span class="badge"><span class="d"></span>Northstar landing</span>
+                            <div class="head">Care that stays with you<em>.</em></div>
+                            <div class="sub">Source Serif 4 · Inter Tight</div>
+                            <div class="swatches">
+                                <span style="background: #7e3a1c"></span>
+                                <span style="background: #e6d2bd"></span>
+                                <span style="background: #f6efdc"></span>
+                                <span style="background: #1f1d1a"></span>
+                            </div>
+                        </div>
+                    </a>
+                    <div class="card-body">
+                        <div class="name">Continuity</div>
+                        <div class="tagline">Care that stays with you.</div>
+                        <div class="desc">Warm clay-and-cream daybook, structured as a patient&#39;s year-long care timeline. Continuity as the design metaphor.</div>
+                        <div class="typo">Source Serif 4 · Inter Tight</div>
+                        <div class="card-footer">
+                            <span class="count" data-card-count>
+                                <em data-card-count-num>—</em>vote on forms
+                            </span>
+                            <a href="./continuity/" class="btn outline">Open <span class="arrow">→</span></a>
+                            <a class="btn dark" href="REPLACE_WITH_YOUR_GOOGLE_FORM_URL" target="_blank" rel="noopener noreferrer" data-vote-slug="continuity">Vote ↗</a>
+                        </div>
+                    </div>
+                </article>
+                
+                <article class="card" data-slug="product">
+                    <a class="card-preview" href="./product/" aria-label="Open Product design"
+                       style="--card-paper: #ffffff; --card-ink: #0a0a0c; --card-accent: #2b15ff;">
+                        <span class="ribbon">Direction · Product</span>
+                        <div class="surface">
+                            <span class="badge"><span class="d"></span>Northstar landing</span>
+                            <div class="head">Show, don&#39;t tell<em>.</em></div>
+                            <div class="sub">Geist · Geist Mono</div>
+                            <div class="swatches">
+                                <span style="background: #2b15ff"></span>
+                                <span style="background: #dcd8ff"></span>
+                                <span style="background: #ffffff"></span>
+                                <span style="background: #0a0a0c"></span>
+                            </div>
+                        </div>
+                    </a>
+                    <div class="card-body">
+                        <div class="name">Product</div>
+                        <div class="tagline">Show, don&#39;t tell.</div>
+                        <div class="desc">Linear-style product showcase. Real-feeling app surfaces — intake, messaging, Rx, queue, DICOM viewer — do the talking.</div>
+                        <div class="typo">Geist · Geist Mono</div>
+                        <div class="card-footer">
+                            <span class="count" data-card-count>
+                                <em data-card-count-num>—</em>vote on forms
+                            </span>
+                            <a href="./product/" class="btn outline">Open <span class="arrow">→</span></a>
+                            <a class="btn dark" href="REPLACE_WITH_YOUR_GOOGLE_FORM_URL" target="_blank" rel="noopener noreferrer" data-vote-slug="product">Vote ↗</a>
+                        </div>
+                    </div>
+                </article>
+                
+                <article class="card" data-slug="ontario">
+                    <a class="card-preview" href="./ontario/" aria-label="Open Ontario design"
+                       style="--card-paper: #f4f3ee; --card-ink: #16221c; --card-accent: #1d4631;">
+                        <span class="ribbon">Direction · Ontario</span>
+                        <div class="surface">
+                            <span class="badge"><span class="d"></span>Northstar landing</span>
+                            <div class="head">Built in Ontario<em>.</em></div>
+                            <div class="sub">IBM Plex Sans · IBM Plex Serif</div>
+                            <div class="swatches">
+                                <span style="background: #1d4631"></span>
+                                <span style="background: #cfe1d3"></span>
+                                <span style="background: #f4f3ee"></span>
+                                <span style="background: #16221c"></span>
+                            </div>
+                        </div>
+                    </a>
+                    <div class="card-body">
+                        <div class="name">Ontario</div>
+                        <div class="tagline">Built in Ontario.</div>
+                        <div class="desc">Provincial Crown-brand feel — pine, lake, copper. Inline SVG Ontario map highlights launch coverage.</div>
+                        <div class="typo">IBM Plex Sans · IBM Plex Serif</div>
+                        <div class="card-footer">
+                            <span class="count" data-card-count>
+                                <em data-card-count-num>—</em>vote on forms
+                            </span>
+                            <a href="./ontario/" class="btn outline">Open <span class="arrow">→</span></a>
+                            <a class="btn dark" href="REPLACE_WITH_YOUR_GOOGLE_FORM_URL" target="_blank" rel="noopener noreferrer" data-vote-slug="ontario">Vote ↗</a>
+                        </div>
+                    </div>
+                </article>
+                
+                <article class="card" data-slug="os">
+                    <a class="card-preview" href="./os/" aria-label="Open Operating System design"
+                       style="--card-paper: #ffffff; --card-ink: #0a0a14; --card-accent: #5b3eff;">
+                        <span class="ribbon">Direction · Operating System</span>
+                        <div class="surface">
+                            <span class="badge"><span class="d"></span>Northstar landing</span>
+                            <div class="head">The OS for personal health<em>.</em></div>
+                            <div class="sub">Onest · JetBrains Mono</div>
+                            <div class="swatches">
+                                <span style="background: #5b3eff"></span>
+                                <span style="background: #d8d0ff"></span>
+                                <span style="background: #ffffff"></span>
+                                <span style="background: #0a0a14"></span>
+                            </div>
+                        </div>
+                    </a>
+                    <div class="card-body">
+                        <div class="name">Operating System</div>
+                        <div class="tagline">The OS for personal health.</div>
+                        <div class="desc">Premium-tech direction. Northstar framed as the operating system for personal health, with an architectural diagram.</div>
+                        <div class="typo">Onest · JetBrains Mono</div>
+                        <div class="card-footer">
+                            <span class="count" data-card-count>
+                                <em data-card-count-num>—</em>vote on forms
+                            </span>
+                            <a href="./os/" class="btn outline">Open <span class="arrow">→</span></a>
+                            <a class="btn dark" href="REPLACE_WITH_YOUR_GOOGLE_FORM_URL" target="_blank" rel="noopener noreferrer" data-vote-slug="os">Vote ↗</a>
+                        </div>
+                    </div>
+                </article>
+                
+                <article class="card" data-slug="manifesto">
+                    <a class="card-preview" href="./manifesto/" aria-label="Open Manifesto design"
+                       style="--card-paper: #f8f4ec; --card-ink: #14100c; --card-accent: #a83227;">
+                        <span class="ribbon">Direction · Manifesto</span>
+                        <div class="surface">
+                            <span class="badge"><span class="d"></span>Northstar landing</span>
+                            <div class="head">The right to a doctor<em>.</em></div>
+                            <div class="sub">Instrument Serif · Inter</div>
+                            <div class="swatches">
+                                <span style="background: #a83227"></span>
+                                <span style="background: #f0d2cb"></span>
+                                <span style="background: #f8f4ec"></span>
+                                <span style="background: #14100c"></span>
+                            </div>
+                        </div>
+                    </a>
+                    <div class="card-body">
+                        <div class="name">Manifesto</div>
+                        <div class="tagline">The right to a doctor.</div>
+                        <div class="desc">Public letter / manifesto. Bold serif declarations, numbered articles, signature block — civic and unmistakably opinionated.</div>
+                        <div class="typo">Instrument Serif · Inter</div>
+                        <div class="card-footer">
+                            <span class="count" data-card-count>
+                                <em data-card-count-num>—</em>vote on forms
+                            </span>
+                            <a href="./manifesto/" class="btn outline">Open <span class="arrow">→</span></a>
+                            <a class="btn dark" href="REPLACE_WITH_YOUR_GOOGLE_FORM_URL" target="_blank" rel="noopener noreferrer" data-vote-slug="manifesto">Vote ↗</a>
+                        </div>
+                    </div>
+                </article>
+                
+            </div>
+        </section>
+
+        <div class="shell">
+            <footer class="footer">
+                <span>© 2026 Northstar Medical · Internal preview · noindex</span>
+                <span>Vote totals refresh on page load</span>
+            </footer>
+        </div>
+    </main>
+
+    
+</body>
+</html>
