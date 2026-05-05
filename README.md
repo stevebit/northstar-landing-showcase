@@ -14,15 +14,15 @@ Voting happens via a Google Form (one form, eight options).
 The "Vote" buttons link to a Google Form:
 
 ```
-REPLACE_WITH_YOUR_GOOGLE_FORM_URL
+https://docs.google.com/forms/d/e/1FAIpQLSfJrLwyQDY74gdISh2ZaNvpvFyvmZXI283vWp9MWZHax_d2bg/viewform
 ```
 
-If the URL above is `REPLACE_WITH_YOUR_GOOGLE_FORM_URL`, swap it everywhere
+If the URL above is `https://docs.google.com/forms/d/e/1FAIpQLSfJrLwyQDY74gdISh2ZaNvpvFyvmZXI283vWp9MWZHax_d2bg/viewform`, swap it everywhere
 with one find-and-replace before pushing:
 
 ```bash
-grep -rl REPLACE_WITH_YOUR_GOOGLE_FORM_URL . | \
-  xargs sed -i '' "s|REPLACE_WITH_YOUR_GOOGLE_FORM_URL|<your-form-url>|g"
+grep -rl https://docs.google.com/forms/d/e/1FAIpQLSfJrLwyQDY74gdISh2ZaNvpvFyvmZXI283vWp9MWZHax_d2bg/viewform . | \
+  xargs sed -i '' "s|https://docs.google.com/forms/d/e/1FAIpQLSfJrLwyQDY74gdISh2ZaNvpvFyvmZXI283vWp9MWZHax_d2bg/viewform|<your-form-url>|g"
 ```
 
 (The `''` after `-i` is for macOS sed; drop it on Linux.)
